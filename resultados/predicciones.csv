@@ -1,0 +1,1025 @@
+country_code,country_name,region,income_group,year,poverty_rate,pobreza_predicha_eval,pobreza_predicha_final,conjunto,grupo_nombre
+AFG,Afghanistan,South Asia,Low income,2007,33.7,41.33991976193743,42.00987309196797,entrenamiento,G4. Ingreso bajo con brecha educativa
+AFG,Afghanistan,South Asia,Low income,2011,38.3,46.734422245852706,43.07836396955011,entrenamiento,G4. Ingreso bajo con brecha educativa
+AFG,Afghanistan,South Asia,Low income,2016,54.5,45.85214129185229,45.3868967736512,entrenamiento,G4. Ingreso bajo con brecha educativa
+AGO,Angola,Sub-Saharan Africa,Lower middle income,2018,32.3,45.03451108708827,43.158319884690485,entrenamiento,G2. Ingreso medio con alta desigualdad
+ALB,Albania,Europe & Central Asia,Upper middle income,2002,25.4,27.80949174702229,28.48022757322011,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ALB,Albania,Europe & Central Asia,Upper middle income,2005,18.5,23.243743786669512,23.682354021914875,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ALB,Albania,Europe & Central Asia,Upper middle income,2016,23.7,22.072458396876332,21.682280937940618,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ALB,Albania,Europe & Central Asia,Upper middle income,2017,23.4,22.06542143942386,21.72524291763438,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ALB,Albania,Europe & Central Asia,Upper middle income,2018,23.0,22.267620507578314,21.594683893065234,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ALB,Albania,Europe & Central Asia,Upper middle income,2019,21.8,21.859563136643416,21.453298672563474,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ALB,Albania,Europe & Central Asia,Upper middle income,2020,22.0,21.033302940752176,19.58772667311657,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ARG,Argentina,Latin America & Caribbean,Upper middle income,2016,30.3,30.089536370170105,28.906940610901003,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ARG,Argentina,Latin America & Caribbean,Upper middle income,2017,25.7,27.561270765743544,26.365464571769873,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ARG,Argentina,Latin America & Caribbean,Upper middle income,2018,32.0,31.22099300373019,31.415921376676962,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ARG,Argentina,Latin America & Caribbean,Upper middle income,2019,35.5,33.61319685226111,34.02359240130716,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ARG,Argentina,Latin America & Caribbean,Upper middle income,2020,42.0,35.731954913714446,35.21893449842435,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ARG,Argentina,Latin America & Caribbean,Upper middle income,2021,37.3,32.093690061459526,32.16982383243048,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ARG,Argentina,Latin America & Caribbean,Upper middle income,2022,39.2,29.121731577863102,30.051511214265393,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ARM,Armenia,Europe & Central Asia,Upper middle income,2019,26.4,23.382920094494168,22.930011659981744,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ARM,Armenia,Europe & Central Asia,Upper middle income,2020,27.0,22.171625707856954,20.833185474635755,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ARM,Armenia,Europe & Central Asia,Upper middle income,2021,26.5,21.922339958641754,20.857360072265273,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ARM,Armenia,Europe & Central Asia,Upper middle income,2022,24.8,19.74685132024541,18.41535565090645,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2002,13.2,16.99017082438854,17.5866089390871,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2003,13.0,13.344829035872245,13.559840510946882,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2004,12.6,13.326697928524998,13.71713791344788,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2005,12.6,12.924899714765969,13.045362757237417,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2006,12.0,13.237536514018029,13.412088867285924,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2007,15.2,14.599519599909318,14.771694576491898,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2008,14.5,14.617777228306435,14.671645146492207,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2009,14.7,14.972561372383673,14.839042676722642,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2010,14.5,14.50204638275996,14.394674930560793,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2011,14.4,14.389590082695058,14.362273790807837,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2012,14.4,14.272618532824948,14.380659789503776,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2013,14.1,14.26610690453199,14.334646256921882,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2014,13.9,14.237487196761917,14.330986394075572,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2015,14.1,14.233427352694813,14.257868165155655,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2016,14.4,14.284676420708553,14.34728734212188,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2017,14.3,14.068626654934299,14.143410995319343,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2018,13.3,14.24095974962167,14.253053406740603,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2019,13.9,14.209616856416151,14.334532480387859,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2020,14.7,14.221553310524875,14.32483526800724,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AUT,Austria,Europe & Central Asia,High income,2021,14.8,14.396614963946131,14.44709923243158,entrenamiento,G1. Mayor ingreso y baja desigualdad
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,2001,49.6,38.77290256049131,38.828848143451545,entrenamiento,G3. Ingreso medio-bajo en expansión
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,2007,15.8,15.479348725902613,15.261237233493071,entrenamiento,G3. Ingreso medio-bajo en expansión
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,2008,13.2,14.143257819020425,13.787889613834235,entrenamiento,G3. Ingreso medio-bajo en expansión
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,2009,10.9,14.150306099265457,14.136958927342224,entrenamiento,G3. Ingreso medio-bajo en expansión
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,2010,9.1,13.20275813795909,12.841735547909625,entrenamiento,G3. Ingreso medio-bajo en expansión
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,2011,7.6,12.558702123156367,12.472753095782494,entrenamiento,G3. Ingreso medio-bajo en expansión
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,2012,6.0,12.169321148655575,12.079593276869591,entrenamiento,G3. Ingreso medio-bajo en expansión
+BDI,Burundi,Sub-Saharan Africa,Low income,2006,67.1,55.94644749111829,56.317174010370714,entrenamiento,G4. Ingreso bajo con brecha educativa
+BDI,Burundi,Sub-Saharan Africa,Low income,2013,64.9,55.72354780899321,55.21762617364864,entrenamiento,G4. Ingreso bajo con brecha educativa
+BEL,Belgium,Europe & Central Asia,High income,2018,14.8,13.920571031547276,13.801588828078216,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BEL,Belgium,Europe & Central Asia,High income,2019,14.1,13.80876942982999,13.67973998727561,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BEL,Belgium,Europe & Central Asia,High income,2020,12.7,13.280091834782953,12.850671349955649,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BEL,Belgium,Europe & Central Asia,High income,2021,13.2,13.54398330992791,13.083440933262755,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BEL,Belgium,Europe & Central Asia,High income,2022,12.3,15.93490163342886,15.002051160165008,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BEN,Benin,Sub-Saharan Africa,Lower middle income,2006,37.5,43.03230393664073,40.44691805019823,prueba,G4. Ingreso bajo con brecha educativa
+BEN,Benin,Sub-Saharan Africa,Lower middle income,2007,33.0,38.254715460661615,36.607938095350114,prueba,G4. Ingreso bajo con brecha educativa
+BEN,Benin,Sub-Saharan Africa,Lower middle income,2010,35.2,34.02333133031768,34.92474704304651,prueba,G4. Ingreso bajo con brecha educativa
+BEN,Benin,Sub-Saharan Africa,Lower middle income,2011,36.2,37.579475696276525,39.25441262710896,prueba,G4. Ingreso bajo con brecha educativa
+BEN,Benin,Sub-Saharan Africa,Lower middle income,2015,40.1,49.024206928879785,46.918567202496064,prueba,G4. Ingreso bajo con brecha educativa
+BEN,Benin,Sub-Saharan Africa,Lower middle income,2018,38.5,31.38238973550245,34.77132810535458,prueba,G4. Ingreso bajo con brecha educativa
+BFA,Burkina Faso,Sub-Saharan Africa,Low income,2018,41.4,42.43217769873852,40.175012239854794,entrenamiento,G3. Ingreso medio-bajo en expansión
+BFA,Burkina Faso,Sub-Saharan Africa,Low income,2021,43.2,40.60496509281589,39.61551035727123,entrenamiento,G3. Ingreso medio-bajo en expansión
+BGD,Bangladesh,South Asia,Lower middle income,2022,18.7,20.894732444965907,21.300049905497417,entrenamiento,G3. Ingreso medio-bajo en expansión
+BGR,Bulgaria,Europe & Central Asia,High income,2015,22.9,20.061192555975246,22.308909041972093,prueba,G1. Mayor ingreso y baja desigualdad
+BGR,Bulgaria,Europe & Central Asia,High income,2016,23.4,20.979850472915334,22.431562294909277,prueba,G1. Mayor ingreso y baja desigualdad
+BGR,Bulgaria,Europe & Central Asia,High income,2017,22.0,21.092073830567383,22.38708705076029,prueba,G1. Mayor ingreso y baja desigualdad
+BGR,Bulgaria,Europe & Central Asia,High income,2018,22.6,21.705740584349883,22.41388976634997,prueba,G1. Mayor ingreso y baja desigualdad
+BGR,Bulgaria,Europe & Central Asia,High income,2019,23.8,21.016516301730444,22.629491821259876,prueba,G1. Mayor ingreso y baja desigualdad
+BGR,Bulgaria,Europe & Central Asia,High income,2020,22.1,21.27864120473411,22.701323029248694,prueba,G1. Mayor ingreso y baja desigualdad
+BGR,Bulgaria,Europe & Central Asia,High income,2021,22.9,20.49249500289585,21.97108194431137,prueba,G1. Mayor ingreso y baja desigualdad
+BGR,Bulgaria,Europe & Central Asia,High income,2022,20.6,17.924226308037635,19.058606707505437,prueba,G1. Mayor ingreso y baja desigualdad
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,2007,18.2,21.00132209111192,20.775803867674963,entrenamiento,G3. Ingreso medio-bajo en expansión
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,2011,17.9,20.765081351350243,20.416373972508516,entrenamiento,G3. Ingreso medio-bajo en expansión
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,2015,16.9,21.080777067522966,20.980226126005736,entrenamiento,G3. Ingreso medio-bajo en expansión
+BLR,Belarus,Europe & Central Asia,Upper middle income,2000,41.9,31.19395906419844,30.932009131326442,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2001,28.9,29.388327254696765,29.49369448778465,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2002,30.5,28.93052372112506,28.01800420648357,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2003,27.1,26.49996289155041,25.404096683494004,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2004,17.8,22.985740277625418,21.251879826002583,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2005,12.7,19.179357011260763,17.237823460252518,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2006,11.1,13.896055925680535,12.293310844944608,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2007,7.7,12.812405544912638,11.890001080056763,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2008,6.1,8.747302741242537,7.883048211630981,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2009,5.4,8.076794439421858,7.165928198253124,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2010,5.2,7.752843514163028,7.898056957017861,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2011,7.3,6.827872236848405,6.692850894055774,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2012,6.3,6.370695661142265,5.911428142422875,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2013,5.5,6.443886682158286,5.959938732578907,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2014,4.8,6.558061671983275,5.970529119751647,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2015,5.1,6.2601650384851055,5.8284042355319805,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2016,5.7,8.08914660629094,7.531013326730319,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2017,5.9,6.394366726611795,5.99862028984517,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2018,5.6,6.45603760053062,6.106503303726713,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2019,5.0,7.081859217857635,5.863461469165285,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2020,4.8,6.6376929314316016,6.557419672355507,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2021,4.1,14.550358137662755,14.587077554566134,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BLR,Belarus,Europe & Central Asia,Upper middle income,2022,3.9,15.315613085719122,15.048775171154881,entrenamiento,G1. Mayor ingreso y baja desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2000,66.4,60.334159755987564,61.916132290364764,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2001,63.1,60.194818403821216,61.46782642509998,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2002,63.3,60.396942545420366,61.87643780288344,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2004,63.1,60.73020821401105,61.324606925328894,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2005,60.6,60.7049255559284,61.24515396581561,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2006,59.9,60.536143900084255,60.53231754338445,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2007,60.1,59.85986869242153,59.16953128641955,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2008,57.3,58.021368967609355,56.90990160821447,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2009,51.3,58.507486501001864,55.96320496420508,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2011,45.1,43.478424939113175,43.86362876788274,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2012,43.3,42.23463234860185,42.96445958285062,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2013,38.9,51.25782740715457,43.74068416539601,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2014,39.1,51.405755263094925,43.34199125052225,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2015,38.6,40.98361302304724,40.469350185439794,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2016,39.5,40.940170923480125,40.05951073176336,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2017,36.4,38.387675160651185,39.19212594152637,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2018,34.5,32.159009462756956,34.96924952924392,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2019,37.2,30.714868453991766,34.38192615942012,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2020,39.0,41.201142547662045,40.672093423479694,prueba,G2. Ingreso medio con alta desigualdad
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,2021,36.4,34.068261387293255,36.31986687816446,prueba,G2. Ingreso medio con alta desigualdad
+BTN,Bhutan,South Asia,Lower middle income,2022,12.4,19.359290348495946,19.98815480035691,entrenamiento,G3. Ingreso medio-bajo en expansión
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,2002,30.6,40.98979695729393,41.9359209655408,entrenamiento,G2. Ingreso medio con alta desigualdad
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,2009,19.3,31.17079169302345,30.927894854281416,entrenamiento,G2. Ingreso medio con alta desigualdad
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,2015,16.1,28.603549746415805,28.80358963172262,entrenamiento,G2. Ingreso medio con alta desigualdad
+CAF,Central African Republic,Sub-Saharan Africa,Low income,2021,68.8,53.235398499490636,56.36396986036553,prueba,G2. Ingreso medio con alta desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2006,15.0,16.050635677022477,15.212909579854655,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2007,15.7,16.15542691062295,15.292062241305869,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2008,15.6,15.818028071585605,15.40631092174656,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2009,15.0,15.88097824471562,15.30697571339213,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2010,15.0,15.791283829883804,15.307160414813483,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2011,15.9,15.467034751459353,15.056534789320954,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2012,14.5,14.91495488443136,14.855105910067854,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2013,13.8,15.464494712588188,15.109092919364445,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2014,15.6,15.35814576049707,15.340229732223385,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2015,14.7,15.388393857748206,15.098630391509477,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2016,15.5,15.507935256425736,15.389426449739867,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2017,14.6,15.509869583329673,15.196286558832862,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2018,16.0,15.57030831743607,15.526998907292112,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2019,15.5,15.56281709782026,15.344062151207236,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2020,14.7,15.594960082901189,15.369925384795406,prueba,G1. Mayor ingreso y baja desigualdad
+CHE,Switzerland,Europe & Central Asia,High income,2021,15.8,15.233781700039568,15.328668375149846,prueba,G1. Mayor ingreso y baja desigualdad
+CHL,Chile,Latin America & Caribbean,High income,2000,36.0,35.00644876253922,35.87943732527685,entrenamiento,G2. Ingreso medio con alta desigualdad
+CHL,Chile,Latin America & Caribbean,High income,2003,35.4,34.04745498981267,35.25466995490067,entrenamiento,G2. Ingreso medio con alta desigualdad
+CHL,Chile,Latin America & Caribbean,High income,2006,29.1,26.901410870716713,25.546082329886143,entrenamiento,G2. Ingreso medio con alta desigualdad
+CHL,Chile,Latin America & Caribbean,High income,2009,25.3,25.081522444994718,24.19544620615547,entrenamiento,G2. Ingreso medio con alta desigualdad
+CHL,Chile,Latin America & Caribbean,High income,2011,22.2,20.579387852354106,21.069098828191883,entrenamiento,G2. Ingreso medio con alta desigualdad
+CHL,Chile,Latin America & Caribbean,High income,2013,14.4,16.760680147635604,17.158894503723737,entrenamiento,G2. Ingreso medio con alta desigualdad
+CHL,Chile,Latin America & Caribbean,High income,2015,11.7,16.883884480182534,17.260341640181213,entrenamiento,G2. Ingreso medio con alta desigualdad
+CHL,Chile,Latin America & Caribbean,High income,2017,8.6,16.161197429787876,16.525486217855867,entrenamiento,G2. Ingreso medio con alta desigualdad
+CHL,Chile,Latin America & Caribbean,High income,2020,10.8,18.33997758746484,19.504112558323424,entrenamiento,G2. Ingreso medio con alta desigualdad
+CHL,Chile,Latin America & Caribbean,High income,2022,6.5,17.09634656008748,17.700381297493877,entrenamiento,G2. Ingreso medio con alta desigualdad
+CHN,China,East Asia & Pacific,Upper middle income,2000,49.8,31.9402952989706,29.594772726012664,entrenamiento,G3. Ingreso medio-bajo en expansión
+CHN,China,East Asia & Pacific,Upper middle income,2005,30.2,27.79767142296844,28.3973663469666,entrenamiento,G3. Ingreso medio-bajo en expansión
+CHN,China,East Asia & Pacific,Upper middle income,2010,17.2,20.772728349283458,22.822123307275508,entrenamiento,G3. Ingreso medio-bajo en expansión
+CHN,China,East Asia & Pacific,Upper middle income,2011,12.7,18.216968063213034,20.075883617933467,entrenamiento,G3. Ingreso medio-bajo en expansión
+CHN,China,East Asia & Pacific,Upper middle income,2012,10.2,16.223584894012955,18.8807336310698,entrenamiento,G3. Ingreso medio-bajo en expansión
+CHN,China,East Asia & Pacific,Upper middle income,2013,8.5,9.144016730222544,11.07957129206706,entrenamiento,G3. Ingreso medio-bajo en expansión
+CHN,China,East Asia & Pacific,Upper middle income,2014,7.2,6.014349825476953,6.494383154162374,entrenamiento,G3. Ingreso medio-bajo en expansión
+CHN,China,East Asia & Pacific,Upper middle income,2015,5.7,5.179000722902542,5.238016924613054,entrenamiento,G3. Ingreso medio-bajo en expansión
+CHN,China,East Asia & Pacific,Upper middle income,2016,4.5,5.016480809482628,5.027411475432604,entrenamiento,G3. Ingreso medio-bajo en expansión
+CHN,China,East Asia & Pacific,Upper middle income,2017,3.1,5.406910127713417,5.589116307509996,entrenamiento,G3. Ingreso medio-bajo en expansión
+CHN,China,East Asia & Pacific,Upper middle income,2018,1.7,5.348203313231601,5.043739361727595,entrenamiento,G3. Ingreso medio-bajo en expansión
+CHN,China,East Asia & Pacific,Upper middle income,2019,0.6,5.564653576458286,5.97648379205217,entrenamiento,G3. Ingreso medio-bajo en expansión
+CHN,China,East Asia & Pacific,Upper middle income,2020,0.0,5.624095250090526,6.016643823659998,entrenamiento,G3. Ingreso medio-bajo en expansión
+CIV,Côte dIvoire,Sub-Saharan Africa,Lower middle income,2015,44.4,36.36415257353584,35.97458395637563,entrenamiento,G4. Ingreso bajo con brecha educativa
+CIV,Côte dIvoire,Sub-Saharan Africa,Lower middle income,2018,39.5,33.36670783111123,32.8737680807758,entrenamiento,G4. Ingreso bajo con brecha educativa
+CIV,Côte dIvoire,Sub-Saharan Africa,Lower middle income,2021,37.5,30.15014803036808,29.73561942924469,entrenamiento,G4. Ingreso bajo con brecha educativa
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,2001,40.2,45.013529475632716,43.42052654046753,entrenamiento,G4. Ingreso bajo con brecha educativa
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,2007,39.9,37.83685046976587,38.37660340803448,entrenamiento,G4. Ingreso bajo con brecha educativa
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,2014,37.5,34.600373052204354,36.03047220836796,entrenamiento,G4. Ingreso bajo con brecha educativa
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,2004,69.3,42.66336564589482,48.62098251674795,prueba,G4. Ingreso bajo con brecha educativa
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,2012,63.9,41.1997411983771,46.37902119149915,prueba,G4. Ingreso bajo con brecha educativa
+COG,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,2005,50.7,44.77174739177944,45.66673033961464,entrenamiento,G2. Ingreso medio con alta desigualdad
+COG,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,2011,40.9,42.79512753713149,43.83515892334851,entrenamiento,G2. Ingreso medio con alta desigualdad
+COL,Colombia,Latin America & Caribbean,Upper middle income,2021,39.7,40.08130630299126,39.75607085522118,entrenamiento,G2. Ingreso medio con alta desigualdad
+COL,Colombia,Latin America & Caribbean,Upper middle income,2022,36.6,39.43348767797161,38.86094606840039,entrenamiento,G2. Ingreso medio con alta desigualdad
+COM,Comoros,Sub-Saharan Africa,Lower middle income,2013,42.4,36.10986981991035,36.76499368606844,entrenamiento,G3. Ingreso medio-bajo en expansión
+CPV,Cabo Verde,Sub-Saharan Africa,Lower middle income,2001,56.8,54.18254872648277,53.78380609094066,entrenamiento,G2. Ingreso medio con alta desigualdad
+CPV,Cabo Verde,Sub-Saharan Africa,Lower middle income,2007,45.4,40.69552178890796,40.676750404770964,entrenamiento,G2. Ingreso medio con alta desigualdad
+CPV,Cabo Verde,Sub-Saharan Africa,Lower middle income,2015,35.2,29.711620470337184,32.2200946662306,entrenamiento,G2. Ingreso medio con alta desigualdad
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,2011,24.8,28.20538065873796,25.862491362933426,prueba,G2. Ingreso medio con alta desigualdad
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,2012,23.5,26.971808664163344,24.726353302874237,prueba,G2. Ingreso medio con alta desigualdad
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,2013,23.3,27.15240722356202,24.61601540698172,prueba,G2. Ingreso medio con alta desigualdad
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,2014,24.6,27.036728312658113,24.297180619744076,prueba,G2. Ingreso medio con alta desigualdad
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,2015,23.6,27.062634015288815,24.350133574862483,prueba,G2. Ingreso medio con alta desigualdad
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,2016,22.9,28.617934836554845,24.708650465941943,prueba,G2. Ingreso medio con alta desigualdad
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,2017,22.1,30.090490011979472,25.440702215086855,prueba,G2. Ingreso medio con alta desigualdad
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,2018,22.9,29.970161904683714,25.6559799025292,prueba,G2. Ingreso medio con alta desigualdad
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,2019,23.9,29.846760317708593,25.724335761022544,prueba,G2. Ingreso medio con alta desigualdad
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,2020,30.0,30.544578949304352,27.685536937864722,prueba,G2. Ingreso medio con alta desigualdad
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,2021,26.2,26.98969508810404,26.145590029780266,prueba,G2. Ingreso medio con alta desigualdad
+CRI,Costa Rica,Latin America & Caribbean,Upper middle income,2022,25.5,24.3598172960546,24.04583918252236,prueba,G2. Ingreso medio con alta desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2004,16.1,18.376841832385796,15.994641644696337,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2005,15.6,18.19970962607678,16.012055212059632,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2006,15.5,19.13173240794077,16.198392242140674,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2007,15.9,19.14065582848428,16.082470408456466,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2008,15.8,19.75683277085469,15.990214643045553,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2009,15.6,20.39384034525206,16.565329679120406,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2010,14.8,19.365019392969117,16.116791773994112,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2011,14.7,19.71647271471319,16.52080548594639,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2012,15.3,19.929635903502092,17.094401503681365,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2013,14.4,20.73547945591773,17.78115845496723,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2014,16.2,20.582575130410312,17.81653683276829,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2015,16.1,20.351932063134527,17.83378627773772,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2016,15.7,19.992113168797093,17.436328936442116,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2017,15.4,19.64115305273059,16.56615628150705,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2018,14.7,20.130758645531397,17.144677869409556,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2019,14.3,19.631253314305866,16.3585175072254,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2020,13.8,20.33210349387739,16.869968369740015,prueba,G1. Mayor ingreso y baja desigualdad
+CYP,Cyprus,Europe & Central Asia,High income,2021,13.9,19.689956672557372,17.47753179934576,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2004,10.4,12.9510339428416,11.158820616728091,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2005,9.9,13.006606770957273,10.476956487523891,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2006,9.6,13.224566721195309,10.265911987818043,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2007,9.0,13.15190158287908,10.06999826957894,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2008,8.6,13.419770021063966,9.943225246313341,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2009,9.0,13.301995534002653,9.770914313235505,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2010,9.8,13.392632118167626,10.026802510070945,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2011,9.6,13.429343519699966,9.999494545883714,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2012,8.6,13.298482726154585,9.829861120542287,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2013,9.7,13.334694533742617,9.890225412453793,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2014,9.7,13.249716174452658,9.834924426587456,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2015,9.7,13.152785708425732,9.826618918580982,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2016,9.1,13.137649410922482,9.791041857347007,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2017,9.6,13.318750162779663,9.960520057180638,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2018,10.1,13.330954639910207,9.997874477654378,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2019,9.5,13.31121747108774,10.014911373436616,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2020,8.6,13.437158353292329,9.898761870746139,prueba,G1. Mayor ingreso y baja desigualdad
+CZE,Czechia,Europe & Central Asia,High income,2021,10.2,13.406222994482851,10.747364210904616,prueba,G1. Mayor ingreso y baja desigualdad
+DEU,Germany,Europe & Central Asia,High income,2019,16.1,15.030941541689396,14.675567468778835,entrenamiento,G1. Mayor ingreso y baja desigualdad
+DEU,Germany,Europe & Central Asia,High income,2020,16.0,15.033557435342033,14.771503580061877,entrenamiento,G1. Mayor ingreso y baja desigualdad
+DEU,Germany,Europe & Central Asia,High income,2021,14.8,14.465775125655943,14.135148390622735,entrenamiento,G1. Mayor ingreso y baja desigualdad
+DJI,Djibouti,Middle East & North Africa,Lower middle income,2017,21.1,29.19588503259213,31.387657743732166,entrenamiento,G3. Ingreso medio-bajo en expansión
+DNK,Denmark,Europe & Central Asia,High income,2019,12.1,12.934548305226185,12.910022431372612,entrenamiento,G1. Mayor ingreso y baja desigualdad
+DNK,Denmark,Europe & Central Asia,High income,2020,12.3,12.906352951178718,12.876197746877585,entrenamiento,G1. Mayor ingreso y baja desigualdad
+DNK,Denmark,Europe & Central Asia,High income,2021,12.4,13.076370152380306,12.943843491251863,entrenamiento,G1. Mayor ingreso y baja desigualdad
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,2017,25.6,24.95142513325839,24.39075078381541,entrenamiento,G1. Mayor ingreso y baja desigualdad
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,2018,22.8,25.14742587086085,24.62764471104292,entrenamiento,G1. Mayor ingreso y baja desigualdad
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,2019,21.0,24.38984133395786,24.533409548690063,entrenamiento,G1. Mayor ingreso y baja desigualdad
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,2020,23.4,24.126750631805624,24.372448607073206,entrenamiento,G1. Mayor ingreso y baja desigualdad
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,2021,23.9,25.693462616160463,26.3034917917965,entrenamiento,G1. Mayor ingreso y baja desigualdad
+DZA,Algeria,Middle East & North Africa,Upper middle income,2011,5.5,10.924891611598719,9.776004335609464,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2007,36.7,37.37155252249528,38.48924070171647,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2008,35.1,36.15448935118317,37.801930992736374,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2009,36.0,34.06934860890183,34.7028468104124,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2010,32.8,32.938622131513995,33.16025955729965,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2011,28.6,28.021328374992294,30.039413993485148,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2012,27.3,29.818324082241833,29.750253954203423,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2013,25.6,28.65698996879392,28.86400187800791,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2014,22.5,24.606694481412795,24.499497349151724,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2015,23.3,25.515518839886873,25.863239347414005,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2016,22.9,24.62346218501037,25.095334825562606,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2017,21.5,24.659385159920824,24.547946590690206,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2018,23.2,24.274709188751135,24.281388488615804,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2019,25.0,25.317038816097675,25.165593239617277,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2020,33.0,30.38533225106931,31.609968272425757,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2021,27.7,26.326400979492895,27.284837175329987,entrenamiento,G2. Ingreso medio con alta desigualdad
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,2022,25.2,25.033909468027986,25.30128775012484,entrenamiento,G2. Ingreso medio con alta desigualdad
+EGY,"Egypt, Arab Rep.",Middle East & North Africa,Lower middle income,2019,29.7,23.46713201381886,21.09785834335548,entrenamiento,G3. Ingreso medio-bajo en expansión
+ESP,Spain,Europe & Central Asia,High income,2003,20.1,19.471292218199906,19.18317468773445,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2004,20.1,19.788211274681125,19.72994686497339,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2005,20.3,19.771936213487233,19.62818547778228,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2006,19.7,19.71403655269543,19.800845291622025,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2007,19.8,19.876840099009584,19.951538793882285,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2008,20.4,19.851151977228536,19.91491419104418,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2009,20.7,19.888344801587188,20.095388995214126,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2010,20.6,19.922990735198645,19.992715879317704,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2011,20.8,20.254776954545918,20.243804274231866,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2012,20.4,19.921336760085403,19.82900310513634,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2013,22.2,20.6285536711816,20.721972008883288,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2014,22.1,20.783670391521845,20.756271774659933,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2015,22.3,20.77822567407501,20.817143611296903,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2016,21.6,20.748639846108865,20.807385086279286,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2017,21.5,20.20970143969968,20.28647560954064,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2018,20.7,20.122289866147288,20.22597170247574,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2019,21.0,20.128187327061983,20.25327035126024,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2020,21.7,20.394702139286164,20.576836580786182,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2021,20.4,19.63653156232291,19.60218141280721,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ESP,Spain,Europe & Central Asia,High income,2022,20.2,19.468761411546918,19.188167902610118,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2003,20.2,21.789599166493577,21.683250283479712,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2004,18.3,20.517175679483554,19.95542235477793,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2005,18.3,20.498358511009247,20.153331478102317,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2006,19.4,20.437045313081704,19.862488513582825,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2007,19.5,19.83878502281773,19.065826996516247,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2008,19.7,19.911558256663476,19.517539112280193,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2009,15.8,19.601202069494143,18.744377232469166,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2010,17.5,19.78050390365678,19.21693970432409,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2011,17.5,20.16546333957901,19.189219515106362,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2012,18.6,20.11188313127759,19.36740390435371,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2013,21.8,20.507677373757932,19.913931956804326,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2014,21.6,20.62038444021049,19.60206943689944,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2015,21.7,20.52317152030616,19.40730362882845,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2016,21.0,20.18836339464077,18.689270857900436,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2017,21.9,19.69172083855769,18.658177956448764,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2018,21.7,19.592881413119347,18.987088724420836,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2019,20.7,19.80286694204901,19.422446943177558,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2020,20.6,19.818692520907927,19.37467784184946,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2021,22.8,19.95070305182249,18.842480556320133,entrenamiento,G1. Mayor ingreso y baja desigualdad
+EST,Estonia,Europe & Central Asia,High income,2022,22.5,19.954402957145856,19.468829141272174,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ETH,Ethiopia,Sub-Saharan Africa,Low income,2004,38.7,45.45853143565385,44.13515702388284,entrenamiento,G4. Ingreso bajo con brecha educativa
+ETH,Ethiopia,Sub-Saharan Africa,Low income,2010,29.6,40.321070031684016,41.624892775804355,entrenamiento,G4. Ingreso bajo con brecha educativa
+ETH,Ethiopia,Sub-Saharan Africa,Low income,2015,23.5,37.79266957046221,37.52870007706495,entrenamiento,G4. Ingreso bajo con brecha educativa
+FIN,Finland,Europe & Central Asia,High income,2003,11.0,12.34381999810409,12.507118722386624,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2004,11.7,12.589664311597154,12.591430229350083,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2005,12.6,12.61560864534252,12.523366733731189,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2006,13.0,12.73211420000179,12.745919079829404,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2007,13.6,12.927282519187402,13.000765088899776,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2008,13.8,12.893576009246036,12.958159935176248,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2009,13.1,12.806502652038343,12.748838594008738,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2010,13.7,12.828123078563527,12.90965331176547,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2011,13.2,12.785599252835114,12.876826048360735,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2012,11.8,12.480881148875984,12.465199315855438,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2013,12.8,12.347718764573317,12.461587840090365,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2014,12.4,12.277077597331788,12.275670153248804,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2015,11.6,12.080066569730052,12.178816389557788,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2016,11.5,12.114693590640085,12.241568757098497,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2017,12.0,12.172950036479628,12.466873189057624,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2018,11.6,12.291755541851911,12.492738272386438,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2019,12.2,12.373631630220626,12.570378888692172,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2020,10.8,11.97506078669819,12.24606004275102,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2021,12.7,12.481872761369909,12.840354759334751,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FIN,Finland,Europe & Central Asia,High income,2022,12.2,15.0546606856581,14.291788020361944,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FJI,Fiji,East Asia & Pacific,Upper middle income,2019,24.1,20.57995425708114,20.564401468261355,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FRA,France,Europe & Central Asia,High income,2021,15.6,16.020061351576913,15.523893240624709,entrenamiento,G1. Mayor ingreso y baja desigualdad
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,Lower middle income,2013,41.2,29.460329621215944,30.27983611080588,prueba,G2. Ingreso medio con alta desigualdad
+GAB,Gabon,Sub-Saharan Africa,Upper middle income,2005,32.7,27.42791289799977,25.93765868793271,entrenamiento,G2. Ingreso medio con alta desigualdad
+GAB,Gabon,Sub-Saharan Africa,Upper middle income,2017,33.4,24.915530819055615,24.533094783957534,entrenamiento,G2. Ingreso medio con alta desigualdad
+GBR,United Kingdom,Europe & Central Asia,High income,2016,17.0,18.253242141521024,17.901714573157726,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GBR,United Kingdom,Europe & Central Asia,High income,2017,18.6,18.725595452061796,18.315159460278508,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GEO,Georgia,Europe & Central Asia,Upper middle income,2006,36.9,33.78796983311949,33.641039787678494,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2007,38.8,32.88807930756792,32.34005325331357,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2008,34.9,29.991140414621306,29.83875984052447,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2009,34.9,31.54048464966583,31.50855339413026,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2010,37.3,31.00353858542109,31.38863320018513,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2011,34.1,28.147310954715884,27.97080122332341,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2012,30.0,26.17662954950634,26.47074499028738,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2013,26.2,24.096889425320644,24.625032415323577,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2014,23.5,23.10091029225798,23.11517186106368,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2015,21.6,22.634685468812958,22.657251644901315,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2016,22.0,22.20869009073055,22.363191537067994,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2017,21.9,22.819681217313462,23.481939293290118,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2018,20.1,21.260319236338226,21.496181439701175,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2019,19.5,20.998031876286213,21.368502718258473,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2020,21.3,21.253142676994162,21.310575813916365,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2021,17.5,20.408416001199242,20.005677970895135,entrenamiento,G3. Ingreso medio-bajo en expansión
+GEO,Georgia,Europe & Central Asia,Upper middle income,2022,15.6,20.149594908349776,19.844409194336375,entrenamiento,G3. Ingreso medio-bajo en expansión
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,2005,31.9,41.811151096800515,43.04209864072612,entrenamiento,G3. Ingreso medio-bajo en expansión
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,2012,24.2,30.90475344105501,30.829522872652525,entrenamiento,G3. Ingreso medio-bajo en expansión
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,2016,23.4,29.812561266877843,30.134512528383663,entrenamiento,G3. Ingreso medio-bajo en expansión
+GIN,Guinea,Sub-Saharan Africa,Lower middle income,2018,43.7,39.19599370735474,37.94886989334611,entrenamiento,G4. Ingreso bajo con brecha educativa
+GMB,"Gambia, The",Sub-Saharan Africa,Low income,2010,48.1,51.825141404871005,47.149081162271926,prueba,G3. Ingreso medio-bajo en expansión
+GMB,"Gambia, The",Sub-Saharan Africa,Low income,2015,48.6,51.42518317167544,51.111649080801975,prueba,G3. Ingreso medio-bajo en expansión
+GMB,"Gambia, The",Sub-Saharan Africa,Low income,2020,53.4,50.62544886945807,51.73644464204897,prueba,G3. Ingreso medio-bajo en expansión
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,2002,64.7,54.15467229219544,56.094903139368675,entrenamiento,G3. Ingreso medio-bajo en expansión
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,2010,48.7,51.84056552929067,52.72075612330568,entrenamiento,G3. Ingreso medio-bajo en expansión
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,2018,47.7,50.42711088701566,49.2961707580837,entrenamiento,G3. Ingreso medio-bajo en expansión
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,2021,50.5,43.860110456426284,44.79609722295636,entrenamiento,G3. Ingreso medio-bajo en expansión
+GNQ,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,2006,76.8,28.347868081479003,28.500380134665914,entrenamiento,G3. Ingreso medio-bajo en expansión
+GRC,Greece,Europe & Central Asia,High income,2002,20.7,19.398146326586932,18.92286725211667,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2003,19.9,19.268061864674127,18.98654115718152,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2004,19.6,19.19774282715013,19.12830145369136,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2005,20.5,19.716789599372134,19.814154884285767,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2006,20.3,19.48622149784256,19.776432751665887,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2007,20.1,19.72591973446899,19.668952295278558,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2008,19.7,19.392042578270704,19.197097230740866,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2009,20.1,19.441793367794247,19.209080661674772,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2010,21.4,20.008125290224267,19.96503765308114,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2011,23.1,20.094553230694864,20.08934564804806,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2012,23.1,20.68799984147073,20.72995213578508,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2013,22.1,20.526095171561174,20.689835473690287,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2014,21.4,20.271997355395772,20.56527503792913,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2015,21.2,19.924986401450028,20.106716867289258,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2016,20.2,19.707680189300717,19.686829932273145,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2017,18.5,19.42109969061175,19.428618264154814,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2018,17.9,19.112865357226298,18.8004762516811,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2019,17.7,19.142951849969045,18.889589510682434,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2020,19.6,19.496775165611826,19.250105645527988,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRC,Greece,Europe & Central Asia,High income,2021,18.8,19.208730986891705,18.79034758881005,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GRD,Grenada,Latin America & Caribbean,Upper middle income,2018,25.0,24.252827030168458,24.092503890840668,entrenamiento,G1. Mayor ingreso y baja desigualdad
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,2000,56.0,51.606717088183586,51.74733121911389,prueba,G2. Ingreso medio con alta desigualdad
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,2006,51.0,50.95064186017086,51.1002616152972,prueba,G2. Ingreso medio con alta desigualdad
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,2014,59.3,33.50773944511902,41.00264497854371,prueba,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2001,63.7,59.46171950108996,61.126328967951885,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2002,64.8,60.57129611105408,61.606831898857564,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2003,65.3,61.08147013062901,61.9273387165882,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2004,64.6,61.171380478396735,61.09206561856479,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2005,63.7,60.56162291782576,60.60856653367577,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2006,59.9,59.74375626055086,59.69889051775267,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2007,58.2,59.6023362786809,59.33170654391633,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2008,59.2,60.89257188111739,60.47293352434608,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2009,58.8,57.99761317677706,58.43652268044564,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2010,60.0,60.50972245369296,60.34645547026508,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2011,61.9,59.81318074010183,59.28710790778291,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2012,66.5,61.60143842290894,61.225514511577785,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2013,64.5,60.6355638552051,61.23394734118795,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2014,62.8,61.141579025682766,61.25210598763408,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2015,63.8,61.3979623876382,60.92470752502585,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2016,60.9,61.55953888779928,61.02086234169323,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2017,64.3,60.13241528242863,59.79834759428179,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2018,61.9,59.44787803830448,57.89800954925148,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2019,59.3,57.45595381946771,54.801749962969915,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2021,73.6,41.09029081313862,40.275664869845166,entrenamiento,G2. Ingreso medio con alta desigualdad
+HND,Honduras,Latin America & Caribbean,Lower middle income,2023,64.1,39.70246934299889,38.28426639949888,entrenamiento,G2. Ingreso medio con alta desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2009,20.6,20.300788372145462,19.373491220839597,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2010,20.9,20.164279461798444,19.77914358345782,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2011,20.4,19.902875017873928,19.557947809500014,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2012,19.5,19.89462752080426,19.565341514936346,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2013,19.4,19.73010369115857,19.522285318798737,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2014,20.0,19.783297618925427,19.65563801991182,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2015,19.5,19.71887739692156,19.35576241037832,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2016,20.0,19.75245984946184,19.55138280069192,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2017,19.3,19.514598018850812,19.401525794709425,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2018,18.3,18.465439459275988,17.768261303937038,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2019,18.3,17.82560568210194,17.25616372913128,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2020,19.2,18.35548798968674,17.633255295538323,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HRV,Croatia,Europe & Central Asia,High income,2021,18.0,16.694721961309295,15.878972901629243,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HTI,Haiti,Latin America & Caribbean,Lower middle income,2012,58.5,47.65663847011118,47.2447227036351,entrenamiento,G2. Ingreso medio con alta desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2004,13.5,13.814545486372284,13.855601027425203,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2005,15.9,18.2303248188627,18.227892448677768,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2006,12.3,12.807537611748979,12.209263541142377,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2007,12.4,12.945256238940676,12.270585674044185,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2008,12.4,12.825349739023524,12.101091792704606,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2009,12.3,12.822537946669994,11.858996200774781,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2010,14.1,13.824054885806879,13.708567500165616,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2011,14.3,13.683880621122853,13.516798694555613,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2012,15.0,15.800236224009359,16.264383056234717,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2013,15.0,16.914526556254316,16.45720195475392,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2014,14.9,16.3601632996766,16.182512725939947,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2015,14.5,15.130765006711753,15.75489118036743,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2016,13.4,14.992578258466619,15.132834312700904,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2017,12.8,14.965695239362294,15.265194597607891,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2018,12.3,13.208461354261782,13.236359627766904,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2019,12.3,14.228568624226515,14.552388656481998,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2020,12.6,13.411449248337519,13.662430093190903,entrenamiento,G1. Mayor ingreso y baja desigualdad
+HUN,Hungary,Europe & Central Asia,High income,2021,12.1,13.162850133303824,13.09367964582942,entrenamiento,G1. Mayor ingreso y baja desigualdad
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2000,19.1,23.985073760394236,22.889095824760584,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2001,18.4,25.19899887185686,24.19378090577435,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2002,18.2,21.67702226790525,20.784536156661808,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2003,17.4,19.460717570070404,19.366150221763395,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2004,16.7,19.941916982694806,20.020895885631106,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2005,16.0,19.26298975853009,18.991003538845355,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2006,17.8,19.288904805909603,19.26508411741709,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2007,16.6,19.516982835360658,19.309208257936596,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2008,15.4,18.59962615086869,17.72289509646844,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2009,14.1,17.97073323890592,17.187434780574605,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2011,12.5,12.004649773619619,11.784034446781002,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2012,12.0,11.30537298587492,11.088811694804432,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2013,11.4,11.586489657824977,11.584175711255872,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2014,11.3,11.725955863747739,11.683708074969152,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2015,11.2,16.003593931200285,14.293765109241777,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2016,10.9,10.81234018413868,10.542339626418322,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2017,10.6,10.470811389429775,10.1975733250182,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2018,9.8,10.35244028270426,10.12305287694775,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2019,9.4,10.39603267813562,9.96538526579357,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2020,9.8,10.447280630809304,10.542100854462745,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2021,10.1,10.111428794519238,9.56562682536632,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2022,9.5,9.94720184481059,9.283987130366333,entrenamiento,G3. Ingreso medio-bajo en expansión
+IDN,Indonesia,East Asia & Pacific,Upper middle income,2023,9.4,9.710283191731643,9.074863170130559,entrenamiento,G3. Ingreso medio-bajo en expansión
+IND,India,South Asia,Lower middle income,2004,37.2,36.750259741484,38.26053024927146,entrenamiento,G3. Ingreso medio-bajo en expansión
+IND,India,South Asia,Lower middle income,2009,29.8,26.699899877513715,28.641121258761565,entrenamiento,G3. Ingreso medio-bajo en expansión
+IND,India,South Asia,Lower middle income,2011,21.9,25.535324846619243,27.14910992497184,entrenamiento,G3. Ingreso medio-bajo en expansión
+IRL,Ireland,Europe & Central Asia,High income,2019,13.8,14.724906919439945,14.419464720372495,entrenamiento,G1. Mayor ingreso y baja desigualdad
+IRL,Ireland,Europe & Central Asia,High income,2020,12.9,14.287233159970365,14.105053470962538,entrenamiento,G1. Mayor ingreso y baja desigualdad
+IRL,Ireland,Europe & Central Asia,High income,2021,14.0,14.289261296683108,14.008910393655096,entrenamiento,G1. Mayor ingreso y baja desigualdad
+IRQ,Iraq,Middle East & North Africa,Upper middle income,2006,22.4,23.19450218903055,23.321315248339204,entrenamiento,G3. Ingreso medio-bajo en expansión
+IRQ,Iraq,Middle East & North Africa,Upper middle income,2012,18.9,15.900825600102511,15.30125183209001,entrenamiento,G3. Ingreso medio-bajo en expansión
+ISL,Iceland,Europe & Central Asia,High income,2003,10.0,15.797492261285976,10.786892050084633,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2004,9.7,15.931319864431307,10.677763841253938,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2005,9.6,16.054123735603934,11.425094911422878,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2006,10.1,17.172943586582992,12.4328322704159,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2007,10.1,17.132869078274997,11.97643611774317,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2008,10.2,18.16787960192704,13.4944365007432,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2009,9.8,16.428918137451692,11.08993347673674,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2010,9.2,14.520271500109363,9.64849768442073,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2011,7.9,14.429520294462014,9.620895493275576,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2012,9.3,14.302329312706254,9.754495533123642,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2013,7.9,14.227444407074545,9.736432093086332,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2014,9.2,14.853760497196365,10.001379134574204,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2015,8.8,14.625399946510834,9.54926213787868,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2016,10.1,15.082278217116919,9.943598662616361,prueba,G1. Mayor ingreso y baja desigualdad
+ISL,Iceland,Europe & Central Asia,High income,2017,8.8,15.103147771093099,9.948381694908813,prueba,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2003,18.9,19.636737639821664,19.55465222890491,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2004,19.2,19.57088534184941,19.572675051239074,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2005,19.3,19.526167789342125,19.387310976011012,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2006,19.5,19.522957234639215,19.37898853449222,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2007,18.9,19.128855429724407,18.92824606599439,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2008,18.4,18.6839248791115,18.44829593758499,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2009,18.7,19.356309351306656,19.247692550574612,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2010,19.8,19.461171313587794,19.504174435704325,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2011,19.5,19.166849613342503,19.1704609162046,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2012,19.3,19.535032979693046,19.56228076113958,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2013,19.4,19.517764428365314,19.536173472222472,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2014,19.9,19.50544415922652,19.45999109126967,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2015,20.6,19.737835833413126,19.419180077893643,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2016,20.3,19.634975939301835,19.63970334049597,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2017,20.3,19.894357342740943,20.063374148248258,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2018,20.1,19.507102636979422,19.53556563310807,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2019,20.0,19.52771396494659,19.571803464935048,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2020,20.1,19.639032238257972,19.825899346588777,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ITA,Italy,Europe & Central Asia,High income,2021,20.1,19.34290771948654,19.421828683303076,entrenamiento,G1. Mayor ingreso y baja desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2000,18.7,17.93956748666686,18.53734260432015,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2001,16.9,17.057925919138537,17.77224439569463,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2002,19.7,29.283165228746565,32.340657450738924,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2003,19.1,17.612038903081558,18.28441328007908,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2004,16.9,25.261817720686214,27.200174849513143,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2005,14.8,17.477285479260225,17.78549085427167,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2006,14.3,16.798332600007342,17.074841636806195,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2007,9.9,19.863996779165387,19.380939793489354,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2008,12.3,16.805165670028494,17.21995714602033,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2009,16.5,17.43094110270865,17.657542326617758,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2010,17.6,18.727427618680384,18.618511057535816,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2012,19.9,19.686577950431197,19.78034752739794,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2013,24.6,19.507705598505837,19.712852043807658,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2014,20.0,19.04852111196741,19.421346398584163,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2015,21.2,19.089871158282627,19.266652536416,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2016,17.1,18.517470359970012,18.631833741293317,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2017,19.3,18.7846074506571,18.811558868295947,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2018,12.6,18.68415898567224,18.69392731828683,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2019,11.0,18.819910858883432,18.97304033775241,entrenamiento,G2. Ingreso medio con alta desigualdad
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,2021,16.7,21.907883638140518,22.31804254652469,entrenamiento,G2. Ingreso medio con alta desigualdad
+JOR,Jordan,Middle East & North Africa,Lower middle income,2018,15.7,18.11251130261097,18.444038926276953,entrenamiento,G3. Ingreso medio-bajo en expansión
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,2018,4.3,12.663346679524498,7.484608990625243,prueba,G1. Mayor ingreso y baja desigualdad
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,2019,4.3,12.889662724686723,7.805873936617288,prueba,G1. Mayor ingreso y baja desigualdad
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,2020,5.3,11.973314647167529,7.878916735431437,prueba,G1. Mayor ingreso y baja desigualdad
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,2021,5.2,13.427313107431326,9.597229649908057,prueba,G1. Mayor ingreso y baja desigualdad
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,2022,5.2,19.399252166004057,16.82192889964562,prueba,G1. Mayor ingreso y baja desigualdad
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,2005,46.8,44.76804690717063,43.37402874837151,entrenamiento,G3. Ingreso medio-bajo en expansión
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,2015,36.1,33.202152867411236,32.161388225142986,entrenamiento,G3. Ingreso medio-bajo en expansión
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,2021,38.6,32.61920756713969,31.88823706438588,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2006,39.9,40.77945062829326,41.72736177478297,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2007,35.0,36.84818696613842,37.944344096823954,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2008,31.7,33.037837859599115,32.99827728841223,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2009,31.7,34.23979474364786,34.24416811678592,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2010,33.7,34.833203231101244,33.460730425394736,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2011,36.8,30.96680258010969,32.10461816483082,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2012,38.0,33.609207495763606,32.55555492301179,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2013,37.0,33.09850474369401,33.052954604376346,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2014,30.6,30.454129137649694,31.519544480625814,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2015,32.1,30.930328615024163,31.84122593390326,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2016,25.4,29.066845607434363,29.168110908395803,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2017,25.6,27.593567972202035,27.716025270765556,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2018,22.4,26.816845413772413,27.30089095798501,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2019,20.1,26.520074247356764,26.592950520499276,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2020,25.3,31.342761167309934,30.019888049146243,entrenamiento,G3. Ingreso medio-bajo en expansión
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,2021,33.3,29.84645690504772,30.164438223846446,entrenamiento,G3. Ingreso medio-bajo en expansión
+KHM,Cambodia,East Asia & Pacific,Lower middle income,2003,50.2,47.04622697298689,45.90503273311367,entrenamiento,G4. Ingreso bajo con brecha educativa
+KHM,Cambodia,East Asia & Pacific,Lower middle income,2006,45.0,41.06226141581729,41.30595769279737,entrenamiento,G4. Ingreso bajo con brecha educativa
+KHM,Cambodia,East Asia & Pacific,Lower middle income,2008,34.0,35.2608377851173,34.272785274055714,entrenamiento,G4. Ingreso bajo con brecha educativa
+KHM,Cambodia,East Asia & Pacific,Lower middle income,2009,23.9,31.333058257180145,30.24322662915136,entrenamiento,G4. Ingreso bajo con brecha educativa
+KHM,Cambodia,East Asia & Pacific,Lower middle income,2010,22.1,28.173766757065188,28.44449562045598,entrenamiento,G4. Ingreso bajo con brecha educativa
+KHM,Cambodia,East Asia & Pacific,Lower middle income,2011,20.5,25.656322158390438,26.510192826660766,entrenamiento,G4. Ingreso bajo con brecha educativa
+KHM,Cambodia,East Asia & Pacific,Lower middle income,2012,17.7,28.31449844770918,28.075966382763944,entrenamiento,G4. Ingreso bajo con brecha educativa
+KIR,Kiribati,East Asia & Pacific,Lower middle income,2019,21.9,29.13652854413532,28.221657675035416,entrenamiento,G3. Ingreso medio-bajo en expansión
+LAO,Lao PDR,East Asia & Pacific,Lower middle income,2018,18.3,24.92769122042185,24.50552929260823,entrenamiento,G3. Ingreso medio-bajo en expansión
+LBN,Lebanon,Middle East & North Africa,Lower middle income,2012,27.4,19.030105478977397,20.608063480698846,prueba,G1. Mayor ingreso y baja desigualdad
+LBR,Liberia,Sub-Saharan Africa,Low income,2014,54.1,49.991504015609436,50.874537195906115,entrenamiento,G4. Ingreso bajo con brecha educativa
+LBR,Liberia,Sub-Saharan Africa,Low income,2016,50.9,51.19271621040172,51.716165193153955,entrenamiento,G4. Ingreso bajo con brecha educativa
+LCA,St. Lucia,Latin America & Caribbean,Upper middle income,2015,25.0,24.848940626692645,26.577002581262498,entrenamiento,G2. Ingreso medio con alta desigualdad
+LKA,Sri Lanka,South Asia,Lower middle income,2002,46.8,42.3575014021711,42.08995444195152,entrenamiento,G3. Ingreso medio-bajo en expansión
+LKA,Sri Lanka,South Asia,Lower middle income,2006,34.1,33.481140682618914,34.21610168088449,entrenamiento,G3. Ingreso medio-bajo en expansión
+LKA,Sri Lanka,South Asia,Lower middle income,2009,28.4,33.22590445960168,33.00018467375823,entrenamiento,G3. Ingreso medio-bajo en expansión
+LKA,Sri Lanka,South Asia,Lower middle income,2012,22.5,23.210309367684367,24.393516175955707,entrenamiento,G3. Ingreso medio-bajo en expansión
+LKA,Sri Lanka,South Asia,Lower middle income,2016,16.0,18.75660832028033,19.242537581896848,entrenamiento,G3. Ingreso medio-bajo en expansión
+LKA,Sri Lanka,South Asia,Lower middle income,2019,14.3,17.062088771331933,17.11225319358814,entrenamiento,G3. Ingreso medio-bajo en expansión
+LSO,Lesotho,Sub-Saharan Africa,Lower middle income,2002,56.6,55.005062321902955,54.83912610746236,entrenamiento,G2. Ingreso medio con alta desigualdad
+LSO,Lesotho,Sub-Saharan Africa,Lower middle income,2017,49.7,41.6468439574529,42.63508923265979,entrenamiento,G2. Ingreso medio con alta desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2004,20.5,20.73438313471009,21.316713279702928,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2005,20.0,20.602003317170524,19.838052004628732,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2006,19.1,20.041119944247736,19.873150862634112,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2007,20.9,20.00722578320385,19.90931994866935,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2008,20.3,20.382746496838358,20.81981983457069,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2009,20.5,21.23205885165487,21.3455497038201,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2010,19.2,19.588665109782053,19.501804992044335,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2011,18.6,19.460502499116153,19.007453138727428,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2012,20.6,19.809223384621685,20.088125435555774,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2013,19.1,20.00807639911525,19.74915921992287,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2014,22.2,21.604893161473424,21.33634082837564,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2015,21.9,21.49889163939308,21.423879135395776,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2016,22.9,21.933721676401873,21.762448273253263,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2017,22.9,21.390998505043854,21.301865965568044,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2018,20.6,20.412761927331434,20.289251170494445,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2019,20.9,20.175890841688,19.57690826493949,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2020,20.0,20.42673223297705,20.188035278016375,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LTU,Lithuania,Europe & Central Asia,High income,2021,20.9,20.41139794638119,20.26861267584575,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LUX,Luxembourg,Europe & Central Asia,High income,2021,17.3,17.006570366565896,15.39950956849016,prueba,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2004,19.4,21.29922061182576,21.43717252507353,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2005,23.5,23.15163126981713,22.818973544227273,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2006,21.2,21.390312456716803,20.94210584763448,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2007,25.9,22.60606670166828,22.381770968790875,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2008,26.4,21.75966490512262,21.647606766243317,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2009,20.9,20.751384694019873,20.977132432196154,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2010,19.0,20.039191420766336,19.930762722932226,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2011,19.2,20.492377607148416,20.791244529660133,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2012,19.4,19.99751593042651,19.835508084927792,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2013,21.2,20.413841229021358,20.360711027311854,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2014,22.5,20.378644184199207,20.271313423093066,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2015,21.8,20.396505213453544,20.19173436575607,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2016,22.1,20.35102448257651,20.181584615628655,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2017,23.3,21.065405038518396,20.871907908755542,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2018,22.9,20.61566821221179,20.24974580719853,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2019,21.6,20.695110088464613,20.343799658839263,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2020,23.4,21.12352291281731,20.91962950352221,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2021,22.5,20.424222055119177,19.82436226018956,entrenamiento,G1. Mayor ingreso y baja desigualdad
+LVA,Latvia,Europe & Central Asia,High income,2022,22.5,20.49019363157889,19.87143762430917,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MAR,Morocco,Middle East & North Africa,Lower middle income,2000,15.3,30.794567053874108,30.397771865889432,entrenamiento,G4. Ingreso bajo con brecha educativa
+MAR,Morocco,Middle East & North Africa,Lower middle income,2007,8.9,22.005305684263856,21.28718525238737,entrenamiento,G4. Ingreso bajo con brecha educativa
+MAR,Morocco,Middle East & North Africa,Lower middle income,2013,4.8,16.646224380428922,17.079586631824494,entrenamiento,G4. Ingreso bajo con brecha educativa
+MDA,Moldova,Europe & Central Asia,Upper middle income,2019,25.2,21.43604599577541,20.631321400510974,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MDA,Moldova,Europe & Central Asia,Upper middle income,2020,26.8,23.10264529057108,22.630469800896908,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MDA,Moldova,Europe & Central Asia,Upper middle income,2021,24.5,19.58076678507067,18.674245307302716,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MDA,Moldova,Europe & Central Asia,Upper middle income,2022,31.1,23.222104177458053,22.560431093096238,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MDG,Madagascar,Sub-Saharan Africa,Low income,2001,70.8,57.98050606758366,56.67999595416335,entrenamiento,G3. Ingreso medio-bajo en expansión
+MDG,Madagascar,Sub-Saharan Africa,Low income,2005,73.2,57.419240990472005,57.82378860395849,entrenamiento,G3. Ingreso medio-bajo en expansión
+MDG,Madagascar,Sub-Saharan Africa,Low income,2010,71.7,57.54447038264414,57.773361003699286,entrenamiento,G3. Ingreso medio-bajo en expansión
+MDG,Madagascar,Sub-Saharan Africa,Low income,2012,70.7,55.946986497493356,54.32058593644626,entrenamiento,G3. Ingreso medio-bajo en expansión
+MDV,Maldives,South Asia,Upper middle income,2019,5.4,15.548446179608996,14.897146199473484,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MEX,Mexico,Latin America & Caribbean,Upper middle income,2016,43.6,39.76718837230309,38.22109123866893,entrenamiento,G2. Ingreso medio con alta desigualdad
+MEX,Mexico,Latin America & Caribbean,Upper middle income,2018,41.9,38.87261947535037,37.01049787457267,entrenamiento,G2. Ingreso medio con alta desigualdad
+MEX,Mexico,Latin America & Caribbean,Upper middle income,2020,43.9,37.810294253050884,36.31744889261156,entrenamiento,G2. Ingreso medio con alta desigualdad
+MEX,Mexico,Latin America & Caribbean,Upper middle income,2022,36.3,31.456923409357636,31.61021906459153,entrenamiento,G2. Ingreso medio con alta desigualdad
+MHL,Marshall Islands,East Asia & Pacific,Upper middle income,2019,7.2,18.990046241337446,18.2987730218736,entrenamiento,G3. Ingreso medio-bajo en expansión
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,2009,27.0,26.25210508807277,26.97417979128828,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,2010,26.8,25.254713879052783,25.474104914857683,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,2011,26.2,24.92614724343727,24.84638962989966,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,2012,24.2,23.919455483981103,23.883318445568914,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,2013,22.1,21.6991088288925,21.82668491851802,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,2014,21.5,21.08644131566052,20.745800848304512,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,2015,21.9,21.573978665911753,21.338111204284218,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,2016,22.2,22.308616696484567,21.874556387950232,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,2017,21.9,21.531824046351804,21.098689755118386,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,2018,21.6,21.430530478388423,20.80486738719069,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,2019,21.8,21.322388364230243,20.81596314377034,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLI,Mali,Sub-Saharan Africa,Low income,2001,50.9,53.35677457751047,54.26187263264771,prueba,G4. Ingreso bajo con brecha educativa
+MLI,Mali,Sub-Saharan Africa,Low income,2006,41.7,48.04678077185971,48.172258125304154,prueba,G4. Ingreso bajo con brecha educativa
+MLI,Mali,Sub-Saharan Africa,Low income,2009,41.1,45.35206150252826,45.00060778441425,prueba,G4. Ingreso bajo con brecha educativa
+MLI,Mali,Sub-Saharan Africa,Low income,2011,45.4,46.907767740528286,44.396513851374664,prueba,G4. Ingreso bajo con brecha educativa
+MLI,Mali,Sub-Saharan Africa,Low income,2013,47.1,45.761094202371616,45.0225216529599,prueba,G4. Ingreso bajo con brecha educativa
+MLI,Mali,Sub-Saharan Africa,Low income,2014,46.9,43.11377173848971,43.31264933528218,prueba,G4. Ingreso bajo con brecha educativa
+MLI,Mali,Sub-Saharan Africa,Low income,2015,47.2,44.557532622501604,45.280842972211175,prueba,G4. Ingreso bajo con brecha educativa
+MLI,Mali,Sub-Saharan Africa,Low income,2016,46.8,48.74542036103014,45.60994290835893,prueba,G4. Ingreso bajo con brecha educativa
+MLI,Mali,Sub-Saharan Africa,Low income,2017,44.9,49.35689283669402,44.689817842194174,prueba,G4. Ingreso bajo con brecha educativa
+MLI,Mali,Sub-Saharan Africa,Low income,2018,43.8,46.49881740418736,43.14382751596155,prueba,G4. Ingreso bajo con brecha educativa
+MLI,Mali,Sub-Saharan Africa,Low income,2019,42.3,46.85010058662488,42.60936924875973,prueba,G4. Ingreso bajo con brecha educativa
+MLI,Mali,Sub-Saharan Africa,Low income,2020,41.9,45.618870719532445,44.36142777298013,prueba,G4. Ingreso bajo con brecha educativa
+MLI,Mali,Sub-Saharan Africa,Low income,2021,44.6,44.19040410862606,43.897289168880825,prueba,G4. Ingreso bajo con brecha educativa
+MLT,Malta,Middle East & North Africa,High income,2004,14.3,17.723506339498623,16.92788749139398,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2005,14.2,17.691617259609355,16.62812682747952,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2006,15.1,15.007540931445085,14.57502481211237,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2007,15.3,15.360607424833479,15.164372373478887,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2008,14.9,15.42226474137315,15.239257457838972,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2009,15.5,16.734578353785064,16.022215608626528,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2010,15.6,15.77277872461213,15.333780846972422,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2011,15.1,15.846808952084826,15.653627156433222,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2012,15.8,16.128388881904634,15.825984377256951,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2013,15.8,16.188723206576377,15.96957802583949,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2014,16.6,16.74339018577773,16.277270410178218,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2015,16.5,17.2205641152315,17.142365251389712,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2016,16.7,16.461377351389903,16.42576985846051,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2017,16.8,16.969139766548263,16.41891422373447,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2018,17.1,16.464630749642556,15.970630394859997,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2019,16.9,18.806826120293604,17.3614945459838,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2020,16.9,19.03575330864825,17.586526236482282,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MLT,Malta,Middle East & North Africa,High income,2021,16.7,20.39752022262136,19.034236536414575,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MMR,Myanmar,East Asia & Pacific,Lower middle income,2005,48.2,39.71754327521605,41.57482978456728,entrenamiento,G3. Ingreso medio-bajo en expansión
+MMR,Myanmar,East Asia & Pacific,Lower middle income,2010,42.2,33.22168340833394,32.7506226055634,entrenamiento,G3. Ingreso medio-bajo en expansión
+MMR,Myanmar,East Asia & Pacific,Lower middle income,2015,32.1,31.377430801938008,29.956279056329993,entrenamiento,G3. Ingreso medio-bajo en expansión
+MMR,Myanmar,East Asia & Pacific,Lower middle income,2017,24.8,27.800543699012195,27.549791899889144,entrenamiento,G3. Ingreso medio-bajo en expansión
+MNE,Montenegro,Europe & Central Asia,Upper middle income,2012,25.2,27.284256693694996,25.80532843768445,prueba,G1. Mayor ingreso y baja desigualdad
+MNE,Montenegro,Europe & Central Asia,Upper middle income,2013,24.1,24.71504560905373,24.39238787179484,prueba,G1. Mayor ingreso y baja desigualdad
+MNE,Montenegro,Europe & Central Asia,Upper middle income,2014,24.4,24.336377031612745,24.363591515891663,prueba,G1. Mayor ingreso y baja desigualdad
+MNE,Montenegro,Europe & Central Asia,Upper middle income,2015,24.0,24.3819378686269,24.344386883894856,prueba,G1. Mayor ingreso y baja desigualdad
+MNE,Montenegro,Europe & Central Asia,Upper middle income,2016,23.6,24.80645053470109,24.293069205738533,prueba,G1. Mayor ingreso y baja desigualdad
+MNE,Montenegro,Europe & Central Asia,Upper middle income,2017,23.8,23.008756737634677,23.393040464337357,prueba,G1. Mayor ingreso y baja desigualdad
+MNE,Montenegro,Europe & Central Asia,Upper middle income,2018,24.5,23.081946750864873,23.692282054695454,prueba,G1. Mayor ingreso y baja desigualdad
+MNE,Montenegro,Europe & Central Asia,Upper middle income,2019,22.6,23.071683548750624,23.28250404401157,prueba,G1. Mayor ingreso y baja desigualdad
+MNE,Montenegro,Europe & Central Asia,Upper middle income,2020,21.2,23.085585958840355,22.7789608648528,prueba,G1. Mayor ingreso y baja desigualdad
+MNE,Montenegro,Europe & Central Asia,Upper middle income,2021,20.3,24.29550948137679,22.978071084767773,prueba,G1. Mayor ingreso y baja desigualdad
+MNG,Mongolia,East Asia & Pacific,Upper middle income,2022,27.1,20.544550665893773,20.11244779614055,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MOZ,Mozambique,Sub-Saharan Africa,Low income,2002,54.1,53.79669828496954,53.64376188381045,prueba,G4. Ingreso bajo con brecha educativa
+MOZ,Mozambique,Sub-Saharan Africa,Low income,2008,54.7,50.05528486847404,49.09201539704847,prueba,G4. Ingreso bajo con brecha educativa
+MOZ,Mozambique,Sub-Saharan Africa,Low income,2014,46.1,50.978753882472276,49.73456379007704,prueba,G4. Ingreso bajo con brecha educativa
+MRT,Mauritania,Sub-Saharan Africa,Lower middle income,2014,34.3,32.336107299338764,34.805782005117344,prueba,G3. Ingreso medio-bajo en expansión
+MRT,Mauritania,Sub-Saharan Africa,Lower middle income,2019,31.8,35.781690905394385,35.43992918450577,prueba,G3. Ingreso medio-bajo en expansión
+MUS,Mauritius,Sub-Saharan Africa,Upper middle income,2012,7.9,20.109365719987256,19.26274208194407,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MUS,Mauritius,Sub-Saharan Africa,Upper middle income,2017,10.3,18.524581803633613,18.407880940511664,entrenamiento,G1. Mayor ingreso y baja desigualdad
+MWI,Malawi,Sub-Saharan Africa,Low income,2004,52.4,56.44677593526577,56.56230956992065,prueba,G3. Ingreso medio-bajo en expansión
+MWI,Malawi,Sub-Saharan Africa,Low income,2010,50.7,50.52328956233504,48.78526527490852,prueba,G3. Ingreso medio-bajo en expansión
+MWI,Malawi,Sub-Saharan Africa,Low income,2016,51.5,51.31743451072882,54.229391751307794,prueba,G3. Ingreso medio-bajo en expansión
+MWI,Malawi,Sub-Saharan Africa,Low income,2019,50.7,44.82770558271095,47.92749005867578,prueba,G3. Ingreso medio-bajo en expansión
+MYS,Malaysia,East Asia & Pacific,Upper middle income,2019,8.4,14.49558630170701,14.613260564198432,entrenamiento,G2. Ingreso medio con alta desigualdad
+MYS,Malaysia,East Asia & Pacific,Upper middle income,2021,6.2,17.03076060437569,17.408602558208166,entrenamiento,G2. Ingreso medio con alta desigualdad
+NAM,Namibia,Sub-Saharan Africa,Upper middle income,2003,37.7,41.73854403105352,43.62705663170215,entrenamiento,G2. Ingreso medio con alta desigualdad
+NAM,Namibia,Sub-Saharan Africa,Upper middle income,2009,28.7,33.92458467853524,33.8823585601316,entrenamiento,G2. Ingreso medio con alta desigualdad
+NAM,Namibia,Sub-Saharan Africa,Upper middle income,2015,17.4,31.26348793299063,31.0468425376363,entrenamiento,G2. Ingreso medio con alta desigualdad
+NER,Niger,Sub-Saharan Africa,Low income,2018,40.8,45.32838884021142,44.32710371268165,entrenamiento,G3. Ingreso medio-bajo en expansión
+NER,Niger,Sub-Saharan Africa,Low income,2021,45.5,46.856973996880505,47.56011365014071,entrenamiento,G3. Ingreso medio-bajo en expansión
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,2018,40.1,31.84747683029902,32.672048459875285,entrenamiento,G3. Ingreso medio-bajo en expansión
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,2001,45.8,53.35846776959998,54.367788169453,entrenamiento,G2. Ingreso medio con alta desigualdad
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,2005,48.3,52.34097015286487,52.53312634092205,entrenamiento,G2. Ingreso medio con alta desigualdad
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,2009,42.5,43.875964853123605,45.61131967582212,entrenamiento,G2. Ingreso medio con alta desigualdad
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,2014,29.6,39.839325650264186,41.623231232450046,entrenamiento,G2. Ingreso medio con alta desigualdad
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,2016,24.9,35.745485647312414,37.460606051011254,entrenamiento,G2. Ingreso medio con alta desigualdad
+NLD,Netherlands,Europe & Central Asia,High income,2015,12.7,13.184334594950943,13.092998886413007,entrenamiento,G1. Mayor ingreso y baja desigualdad
+NLD,Netherlands,Europe & Central Asia,High income,2016,13.2,13.482403361730194,13.39536738264183,entrenamiento,G1. Mayor ingreso y baja desigualdad
+NLD,Netherlands,Europe & Central Asia,High income,2017,13.3,13.584266597627618,13.548992235089337,entrenamiento,G1. Mayor ingreso y baja desigualdad
+NLD,Netherlands,Europe & Central Asia,High income,2018,13.2,13.789100122329971,13.608357828838368,entrenamiento,G1. Mayor ingreso y baja desigualdad
+NLD,Netherlands,Europe & Central Asia,High income,2019,13.4,14.682664504010278,13.863547008296143,entrenamiento,G1. Mayor ingreso y baja desigualdad
+NLD,Netherlands,Europe & Central Asia,High income,2020,14.4,13.769246990398191,12.989049571232126,entrenamiento,G1. Mayor ingreso y baja desigualdad
+NLD,Netherlands,Europe & Central Asia,High income,2021,14.5,13.757717656201924,13.113166069225683,entrenamiento,G1. Mayor ingreso y baja desigualdad
+NOR,Norway,Europe & Central Asia,High income,2020,12.6,14.97777737632061,14.384161868576102,entrenamiento,G1. Mayor ingreso y baja desigualdad
+NOR,Norway,Europe & Central Asia,High income,2021,12.2,14.931436071008116,14.312536954286594,entrenamiento,G1. Mayor ingreso y baja desigualdad
+NPL,Nepal,South Asia,Lower middle income,2022,20.3,26.33871166790263,27.599439205503433,entrenamiento,G3. Ingreso medio-bajo en expansión
+PAK,Pakistan,South Asia,Lower middle income,2001,64.3,43.167306638728775,44.229660456645746,entrenamiento,G4. Ingreso bajo con brecha educativa
+PAK,Pakistan,South Asia,Lower middle income,2004,51.7,44.02212003646507,41.27483533680372,entrenamiento,G4. Ingreso bajo con brecha educativa
+PAK,Pakistan,South Asia,Lower middle income,2005,50.4,43.52300280878535,40.39663097079935,entrenamiento,G4. Ingreso bajo con brecha educativa
+PAK,Pakistan,South Asia,Lower middle income,2007,44.1,38.657988776436056,37.62655011952392,entrenamiento,G4. Ingreso bajo con brecha educativa
+PAK,Pakistan,South Asia,Lower middle income,2010,36.8,36.08760690607267,35.42963152389176,entrenamiento,G4. Ingreso bajo con brecha educativa
+PAK,Pakistan,South Asia,Lower middle income,2011,36.3,34.876744753193485,35.14425610535546,entrenamiento,G4. Ingreso bajo con brecha educativa
+PAK,Pakistan,South Asia,Lower middle income,2013,29.5,32.034578128851436,31.771472034715305,entrenamiento,G4. Ingreso bajo con brecha educativa
+PAK,Pakistan,South Asia,Lower middle income,2015,24.3,30.471044426074755,29.89709384383441,entrenamiento,G4. Ingreso bajo con brecha educativa
+PAK,Pakistan,South Asia,Lower middle income,2018,21.9,29.887909260392686,28.810326443507382,entrenamiento,G4. Ingreso bajo con brecha educativa
+PAN,Panama,Latin America & Caribbean,High income,2000,37.9,35.93322576902943,35.78258509914128,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2005,36.6,34.92214867689069,35.51807986654972,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2006,38.3,35.29913996334763,36.04048379987163,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2007,36.5,33.56175858531018,33.59560760254112,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2008,33.8,33.2025924497172,33.010837655984425,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2009,33.4,31.586070653828827,30.887866136597452,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2010,29.8,29.76439377262738,28.948884881795706,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2011,27.6,29.920262170796917,30.12557925205295,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2012,26.5,28.603450000262757,28.53841132603816,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2013,25.8,26.934761657732476,26.570067534216992,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2014,25.6,25.008559340519653,24.631786971606985,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2015,23.0,24.15554856740624,23.44100363895742,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2016,22.1,23.153254586869416,22.88526334149097,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2017,20.7,22.54995618804602,22.252099056804322,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2018,21.4,21.786970492552427,21.302602340164366,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2019,21.5,21.626343314175248,21.34115187720141,entrenamiento,G2. Ingreso medio con alta desigualdad
+PAN,Panama,Latin America & Caribbean,High income,2021,21.8,23.66352340035982,23.467837288622604,entrenamiento,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2004,58.7,49.78933676021984,51.59022924631696,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2005,55.6,47.434001102685606,48.53210256599834,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2006,49.2,46.70260381367288,46.64724893776384,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2007,42.4,39.03899902489896,40.582015750841265,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2008,37.3,37.38579693255215,37.48777670813944,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2009,33.5,33.583289991050705,34.05723991097286,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2010,30.8,31.305588881772717,31.297875002345098,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2011,27.8,30.565424739679553,27.57122660637375,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2012,25.8,28.602792803654054,24.881984807034744,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2013,23.9,28.973824213254655,24.528486154021962,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2014,22.7,29.158758201864458,24.134432331560216,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2015,21.8,30.030032017475527,25.152137002924366,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2016,20.7,28.416054545321234,23.08364937131194,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2017,21.7,28.294863396484676,23.237308621296688,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2018,20.5,28.992995697247807,23.915633985769386,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2019,20.2,27.51358731977356,23.887068964416443,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2020,30.1,29.080361700970624,26.623023889451535,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2021,25.9,27.218477788450222,25.91338392477019,prueba,G2. Ingreso medio con alta desigualdad
+PER,Peru,Latin America & Caribbean,Upper middle income,2022,27.5,26.65465700942753,25.19906885286399,prueba,G2. Ingreso medio con alta desigualdad
+PHL,Philippines,East Asia & Pacific,Lower middle income,2006,26.6,33.40888190250724,32.0641264745224,entrenamiento,G2. Ingreso medio con alta desigualdad
+PHL,Philippines,East Asia & Pacific,Lower middle income,2009,26.3,31.495912314107766,29.426796146138003,entrenamiento,G2. Ingreso medio con alta desigualdad
+PHL,Philippines,East Asia & Pacific,Lower middle income,2012,25.2,26.76209857640213,24.177520549352312,entrenamiento,G2. Ingreso medio con alta desigualdad
+PHL,Philippines,East Asia & Pacific,Lower middle income,2015,23.5,26.515613239150216,23.97109601217352,entrenamiento,G2. Ingreso medio con alta desigualdad
+PHL,Philippines,East Asia & Pacific,Lower middle income,2018,16.7,23.259481662857574,21.332985364612448,entrenamiento,G2. Ingreso medio con alta desigualdad
+PHL,Philippines,East Asia & Pacific,Lower middle income,2021,18.1,19.288658216839075,17.957436534074212,entrenamiento,G2. Ingreso medio con alta desigualdad
+PLW,Palau,East Asia & Pacific,High income,2006,24.9,20.72780699267453,20.61062922747319,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PNG,Papua New Guinea,East Asia & Pacific,Lower middle income,2009,39.9,34.39495031570598,33.820056642365486,entrenamiento,G3. Ingreso medio-bajo en expansión
+POL,Poland,Europe & Central Asia,High income,2020,11.8,13.040949585303059,11.920896756466998,entrenamiento,G1. Mayor ingreso y baja desigualdad
+POL,Poland,Europe & Central Asia,High income,2021,12.2,13.292662549142104,12.033296578688056,entrenamiento,G1. Mayor ingreso y baja desigualdad
+POL,Poland,Europe & Central Asia,High income,2022,11.8,18.81274608023049,18.538077025378996,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2003,20.4,20.30977192836132,20.047977822013046,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2004,19.4,19.945023548617346,19.633727357826718,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2005,18.5,19.84332489877666,19.47236239464916,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2006,18.1,19.85418319732648,19.338667355785024,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2007,18.5,19.454873052810793,19.15842889198444,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2008,17.9,19.480413872496516,19.175361756018308,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2009,17.9,19.16798481072783,18.926346424481086,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2010,18.0,19.344270934761525,19.15262696148295,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2011,17.9,19.485470533504593,19.18432740993512,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2012,18.7,19.50490778359519,19.285740906316992,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2013,19.5,19.47953488813689,19.34738034064538,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2014,19.5,19.238195851374837,18.96504525775162,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2015,19.0,19.044218283404557,18.91709537108229,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2016,18.3,18.8087216565704,18.706553450838378,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2017,17.3,18.696395650345018,18.493065360664357,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2018,17.2,18.491978562898247,18.40571362187093,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2019,16.2,18.37989754985256,18.180638078997863,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2020,18.4,18.98430932225013,19.09145933283872,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRT,Portugal,Europe & Central Asia,High income,2021,16.4,18.769292271947165,18.800288366491394,entrenamiento,G1. Mayor ingreso y baja desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2002,57.7,49.456705375942164,52.18028845223119,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2003,51.4,48.97599463235569,51.448929820993115,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2004,48.8,48.07548224232199,50.49071320176786,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2005,44.9,47.6628396391191,49.90007634845231,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2006,48.9,47.16741474285522,48.81934855027915,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2007,45.3,44.52190276708586,45.41757871247544,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2008,43.2,37.709993054043494,38.29841691934648,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2009,41.6,36.50978479071095,37.04081814778717,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2010,39.0,37.14646079753725,37.7155760044063,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2011,37.0,34.38051642556752,34.160687195704675,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2012,31.4,29.88723396781931,29.6571800275864,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2013,28.0,28.192743033735812,27.811441355498797,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2014,27.2,29.244626782550853,28.994898066837784,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2015,26.6,27.676948580016198,26.968242604486992,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2016,28.9,28.80972264000715,28.43051760661183,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2017,26.4,28.30200159316746,27.25879417476021,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2018,24.2,25.477593828003084,24.956065968280985,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2019,23.5,25.24409500462991,25.988608851250103,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2020,26.9,26.49678475360205,27.779667672463237,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2021,26.9,25.936913105171087,25.50473839419537,entrenamiento,G2. Ingreso medio con alta desigualdad
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,2022,24.7,24.62274355855153,25.02606140955854,entrenamiento,G2. Ingreso medio con alta desigualdad
+PSE,West Bank and Gaza,Middle East & North Africa,Lower middle income,2010,25.7,26.949821166876653,27.287932957582587,entrenamiento,G3. Ingreso medio-bajo en expansión
+PSE,West Bank and Gaza,Middle East & North Africa,Lower middle income,2011,25.8,28.068614191120062,27.694034272340414,entrenamiento,G3. Ingreso medio-bajo en expansión
+PSE,West Bank and Gaza,Middle East & North Africa,Lower middle income,2016,29.2,24.61083048137857,24.35125643905786,entrenamiento,G3. Ingreso medio-bajo en expansión
+ROU,Romania,Europe & Central Asia,High income,2006,24.6,23.819850671650503,24.24714754532579,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2007,23.6,22.101600627500403,22.261435589278936,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2008,22.1,21.14422558963344,21.59536543494416,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2009,21.6,20.962698897069153,21.014189806606453,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2010,22.3,20.579771025197463,20.44836465771001,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2011,22.9,21.399287130139733,21.755983513513588,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2012,23.0,21.79918918987523,22.020654646530144,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2013,25.1,22.56135063248887,22.333568860608487,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2014,25.4,22.458308499399443,22.71268723422071,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2015,25.3,21.849226135545365,21.810481026237238,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2016,23.6,21.092839498548713,20.264991178650877,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2017,23.5,22.50575360015024,22.51284672780207,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2018,23.8,21.638884639025044,21.433100992776,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2019,23.4,20.799382870905262,20.037774252024487,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2020,22.5,20.82923138986563,20.041307774297547,entrenamiento,G1. Mayor ingreso y baja desigualdad
+ROU,Romania,Europe & Central Asia,High income,2021,21.2,19.782493720316154,19.286786249985017,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2000,29.0,28.89605703367899,28.108235836671472,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2002,24.6,23.939601565010303,22.89968920904889,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2003,20.3,21.393993007486447,20.21532261937364,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2004,17.6,16.242413716691168,15.82531886506923,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2005,17.8,15.563052871764885,15.444576661155839,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2006,15.2,15.665201147658045,15.273586780359386,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2007,13.3,14.650710627587536,14.739861288968596,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2008,13.4,13.745739981025912,13.754563957544123,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2009,13.0,14.095459654979074,14.104352873785174,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2010,12.5,14.590913037265155,14.062804504957155,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2011,12.7,13.44916401301717,13.256642792783873,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2012,10.7,13.228769305994556,13.222139019705097,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2013,10.8,13.087976335744301,13.133836450406198,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2014,11.3,13.256081117928998,14.030136036802542,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2015,13.4,13.63425300732531,14.315212086887186,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2016,13.2,13.574343892050797,14.509245773994174,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2017,12.9,13.029449195067539,13.161468906061463,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2018,12.6,12.957071708091004,13.056240699582737,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2019,12.3,12.989958499095588,13.411661457704538,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2020,12.1,14.340374807270488,14.228019701440695,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RUS,Russian Federation,Europe & Central Asia,High income,2021,11.0,14.254418888535323,14.374440366069754,entrenamiento,G1. Mayor ingreso y baja desigualdad
+RWA,Rwanda,Sub-Saharan Africa,Low income,2013,39.1,46.25813067462972,43.7818455164212,entrenamiento,G3. Ingreso medio-bajo en expansión
+RWA,Rwanda,Sub-Saharan Africa,Low income,2016,38.2,43.06229508464638,41.738474702555465,entrenamiento,G3. Ingreso medio-bajo en expansión
+SDN,Sudan,Sub-Saharan Africa,Low income,2009,46.5,39.48017164414105,36.97605882489257,entrenamiento,G4. Ingreso bajo con brecha educativa
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,2001,55.2,46.04115779517038,47.53660054842759,entrenamiento,G3. Ingreso medio-bajo en expansión
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,2005,48.3,42.36770790412495,41.16787600133387,entrenamiento,G3. Ingreso medio-bajo en expansión
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,2011,46.7,39.25397409476773,40.62590181530725,entrenamiento,G3. Ingreso medio-bajo en expansión
+SLB,Solomon Islands,East Asia & Pacific,Lower middle income,2005,22.7,36.124424599087995,33.29101621349328,prueba,G3. Ingreso medio-bajo en expansión
+SLB,Solomon Islands,East Asia & Pacific,Lower middle income,2012,12.7,32.97482387617256,26.8254529289238,prueba,G3. Ingreso medio-bajo en expansión
+SLE,Sierra Leone,Sub-Saharan Africa,Low income,2011,62.4,47.687672514771286,49.75617324387227,entrenamiento,G4. Ingreso bajo con brecha educativa
+SLE,Sierra Leone,Sub-Saharan Africa,Low income,2018,56.8,50.559925423356525,49.201249554238814,entrenamiento,G4. Ingreso bajo con brecha educativa
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,2020,26.2,23.82985468484851,24.126712865246066,entrenamiento,G2. Ingreso medio con alta desigualdad
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,2021,24.6,25.931779352245456,26.888387636712974,entrenamiento,G2. Ingreso medio con alta desigualdad
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,2022,26.6,24.364215213286347,24.820854273187305,entrenamiento,G2. Ingreso medio con alta desigualdad
+SOM,Somalia,Sub-Saharan Africa,Low income,2022,54.4,48.50340816281201,50.382137981038554,prueba,G3. Ingreso medio-bajo en expansión
+SRB,Serbia,Europe & Central Asia,Upper middle income,2012,24.5,24.270840163862875,24.698414123715196,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SRB,Serbia,Europe & Central Asia,Upper middle income,2013,25.0,23.39444566755099,24.08385370820188,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SRB,Serbia,Europe & Central Asia,Upper middle income,2014,26.7,24.757182315354648,24.992390392268998,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SRB,Serbia,Europe & Central Asia,Upper middle income,2015,25.9,24.588394630341835,25.019084297735006,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SRB,Serbia,Europe & Central Asia,Upper middle income,2016,25.7,23.103105850737602,23.679135984501574,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SRB,Serbia,Europe & Central Asia,Upper middle income,2017,24.3,21.381960904183234,21.945283302021473,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SRB,Serbia,Europe & Central Asia,Upper middle income,2018,23.2,20.080009333505256,20.192764537698018,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SRB,Serbia,Europe & Central Asia,Upper middle income,2019,21.7,20.00249658601856,20.087354349767025,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SRB,Serbia,Europe & Central Asia,Upper middle income,2020,21.2,20.147976583371886,20.371020095927083,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SRB,Serbia,Europe & Central Asia,Upper middle income,2021,20.0,21.032131902633825,20.810535895948885,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SSD,South Sudan,Sub-Saharan Africa,Low income,2016,82.3,43.607511290133814,41.916490002307064,entrenamiento,G3. Ingreso medio-bajo en expansión
+STP,São Tomé and Principe,Sub-Saharan Africa,Lower middle income,2017,55.5,33.81360919214515,39.56113761004462,prueba,G3. Ingreso medio-bajo en expansión
+SVK,Slovak Republic,Europe & Central Asia,High income,2004,13.3,12.305614190460691,12.610890477499105,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2005,11.6,12.760645169596925,13.240314735131953,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2006,10.6,12.338165250550055,12.473146121823898,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2007,10.9,12.205132259452295,12.416644969949267,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2008,11.0,12.211284586767427,11.857881277446587,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2009,12.0,12.58782392609627,12.35360008408087,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2010,13.0,12.5932813430792,12.412763157173474,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2011,13.2,12.682118918312556,12.231504843082089,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2012,12.8,12.668863097110167,12.29545323628293,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2013,12.6,12.669783839646197,12.5932061421174,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2014,12.3,12.382853251529873,12.081207454577184,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2015,12.7,12.40089380685117,12.153011035769046,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2016,12.4,12.21638072335157,12.129653286457678,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2017,12.2,12.078294114202928,12.049727425449698,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2018,11.9,12.140604647236444,11.937042635637493,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2019,11.4,12.118116305638166,11.91680885493004,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2020,12.3,12.120493918882985,12.015215041573219,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVK,Slovak Republic,Europe & Central Asia,High income,2021,13.7,12.46177819742164,12.293941422950105,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2004,12.2,13.474310510733543,12.864974697725591,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2005,11.6,12.572508363078915,12.45035656685438,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2006,11.5,12.562477945409036,12.476034450032207,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2007,12.3,12.519162820004686,12.571077988560397,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2008,11.3,12.483452534185977,12.328412436102377,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2009,12.7,13.086046853771515,12.888581465027373,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2010,13.6,13.121864139557296,13.13232873689934,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2011,13.5,13.110105722793985,13.07105542677209,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2012,14.5,13.88467978688261,13.269094174597866,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2013,14.5,14.163459189811332,13.320215166994915,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2014,14.3,13.85785338575674,13.269899348634704,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2015,13.9,13.77854965019366,13.245058709947584,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2016,13.3,13.41566811941563,12.98903973535684,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2017,13.3,12.907437221003365,12.706696831766944,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2018,12.0,12.686330342571011,12.353286408782685,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2019,12.4,12.67312786833614,12.330027382746698,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2020,11.7,12.961216818776208,12.440725990491929,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2021,12.1,12.80928867315772,12.509030339594027,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SVN,Slovenia,Europe & Central Asia,High income,2022,12.7,19.056323870111044,18.697542648814093,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2007,13.5,14.038790045458029,13.324094447158778,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2008,14.4,14.381960549360313,13.98226788006809,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2009,14.8,14.021372028367956,13.657802479465623,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2010,15.4,14.28072207934764,13.791278464152144,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2011,15.2,14.454618958001504,13.809131339574451,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2012,16.0,14.567737424078484,13.724534767841224,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2013,15.6,15.532879546617757,15.30672472176017,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2014,16.3,15.266119096060038,14.596857336762275,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2015,16.2,15.417744546471583,15.27066617951911,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2016,15.8,15.697998924140705,15.660263793594986,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2017,16.4,15.604477758269635,15.468391035334049,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2018,17.1,15.89620874901413,15.72665812303846,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2019,16.1,15.394637974335943,15.416765832286492,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2020,15.7,15.244429417037448,15.37436974812611,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2021,16.0,14.941945304324781,14.50878249497654,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWE,Sweden,Europe & Central Asia,High income,2022,16.1,15.856418249988192,15.028260055906205,entrenamiento,G1. Mayor ingreso y baja desigualdad
+SWZ,Eswatini,Sub-Saharan Africa,Lower middle income,2000,69.0,55.31914800932928,54.94983060085912,entrenamiento,G2. Ingreso medio con alta desigualdad
+SWZ,Eswatini,Sub-Saharan Africa,Lower middle income,2009,63.0,48.07271078430799,48.55818917211766,entrenamiento,G2. Ingreso medio con alta desigualdad
+SWZ,Eswatini,Sub-Saharan Africa,Lower middle income,2016,58.9,48.83709344347599,49.033308051824704,entrenamiento,G2. Ingreso medio con alta desigualdad
+SYC,Seychelles,Sub-Saharan Africa,High income,2013,39.3,32.34456385731848,31.345494061098126,entrenamiento,G2. Ingreso medio con alta desigualdad
+SYC,Seychelles,Sub-Saharan Africa,High income,2018,25.3,19.415109548475087,18.602857650407195,entrenamiento,G2. Ingreso medio con alta desigualdad
+SYR,Syrian Arab Republic,Middle East & North Africa,Low income,2003,30.1,36.320225466343935,35.86105541416029,prueba,G3. Ingreso medio-bajo en expansión
+SYR,Syrian Arab Republic,Middle East & North Africa,Low income,2007,35.2,34.47373072760132,35.65070531961475,prueba,G3. Ingreso medio-bajo en expansión
+TCD,Chad,Sub-Saharan Africa,Low income,2018,42.3,46.525937528773845,45.91865544586491,entrenamiento,G4. Ingreso bajo con brecha educativa
+TGO,Togo,Sub-Saharan Africa,Low income,2018,45.5,46.072601300790055,43.67264137345127,entrenamiento,G3. Ingreso medio-bajo en expansión
+THA,Thailand,East Asia & Pacific,Upper middle income,2000,42.3,32.04126466517627,32.17246142136673,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2002,32.4,29.679144610421677,30.14661567882439,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2004,26.8,27.401604194040246,27.818992680521582,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2006,21.9,24.191241262750193,24.23494787947681,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2007,20.0,19.091553609082506,18.846753502589962,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2008,20.4,19.550924743343455,20.173855410132955,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2009,17.9,18.097765745212197,18.798493747260704,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2010,16.4,16.9588292121367,16.840080934009578,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2011,13.2,12.83021128359496,12.457636686762841,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2012,12.6,12.376813019993897,12.244107112745928,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2013,10.9,10.965218936790395,10.712934766430207,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2014,10.5,11.093404950304079,10.919621227735783,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2015,7.2,10.561116240213076,9.18547465457045,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2016,8.6,9.472196704255602,8.991242394285507,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2017,7.9,8.73040904838989,8.351218631035136,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2018,9.9,8.851811245164651,8.29305192144582,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2019,6.2,8.155689218599884,7.448472197221742,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2020,6.8,8.824455988839446,8.431280705109076,entrenamiento,G2. Ingreso medio con alta desigualdad
+THA,Thailand,East Asia & Pacific,Upper middle income,2021,6.3,8.484368836144643,7.92570311606609,entrenamiento,G2. Ingreso medio con alta desigualdad
+TJK,Tajikistan,Europe & Central Asia,Lower middle income,2021,23.2,30.78460431017317,29.86209648302062,entrenamiento,G3. Ingreso medio-bajo en expansión
+TJK,Tajikistan,Europe & Central Asia,Lower middle income,2022,22.5,27.812047013401546,28.281341294092236,entrenamiento,G3. Ingreso medio-bajo en expansión
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,2001,36.3,41.71646313925151,42.22016291703938,prueba,G3. Ingreso medio-bajo en expansión
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,2007,50.4,40.122001596627484,42.590543124407965,prueba,G3. Ingreso medio-bajo en expansión
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,2014,41.8,30.162065799983786,31.358562064333302,prueba,G3. Ingreso medio-bajo en expansión
+TON,Tonga,East Asia & Pacific,Upper middle income,2021,20.6,19.178408929415312,18.883055398045517,prueba,G1. Mayor ingreso y baja desigualdad
+TUN,Tunisia,Middle East & North Africa,Lower middle income,2000,25.4,28.848226809470823,31.42272966359275,entrenamiento,G3. Ingreso medio-bajo en expansión
+TUN,Tunisia,Middle East & North Africa,Lower middle income,2005,23.1,24.793948324977467,25.9376379464786,entrenamiento,G3. Ingreso medio-bajo en expansión
+TUN,Tunisia,Middle East & North Africa,Lower middle income,2010,20.5,19.62819296848524,20.377200687373264,entrenamiento,G3. Ingreso medio-bajo en expansión
+TUN,Tunisia,Middle East & North Africa,Lower middle income,2015,15.2,17.51486641909373,17.768664822758645,entrenamiento,G3. Ingreso medio-bajo en expansión
+TUN,Tunisia,Middle East & North Africa,Lower middle income,2021,16.6,17.65447036167186,17.9421017028833,entrenamiento,G3. Ingreso medio-bajo en expansión
+TUR,Türkiye,Europe & Central Asia,Upper middle income,2021,14.4,25.001740831847833,24.800305721799425,entrenamiento,G1. Mayor ingreso y baja desigualdad
+TUV,Tuvalu,East Asia & Pacific,Upper middle income,2010,26.3,28.407101287868844,27.65239596047037,entrenamiento,G2. Ingreso medio con alta desigualdad
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,2000,35.6,46.07572303691176,44.63097858628013,entrenamiento,G3. Ingreso medio-bajo en expansión
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,2007,34.4,43.75909976969481,42.34460635518735,entrenamiento,G3. Ingreso medio-bajo en expansión
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,2011,28.2,36.57978012818654,34.488424944763686,entrenamiento,G3. Ingreso medio-bajo en expansión
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,2018,26.4,33.57639961008556,32.43693451650003,entrenamiento,G3. Ingreso medio-bajo en expansión
+UGA,Uganda,Sub-Saharan Africa,Low income,2002,38.8,50.30971478661052,48.93026185543471,prueba,G3. Ingreso medio-bajo en expansión
+UGA,Uganda,Sub-Saharan Africa,Low income,2005,31.1,42.97265611691618,46.4965287589317,prueba,G3. Ingreso medio-bajo en expansión
+UGA,Uganda,Sub-Saharan Africa,Low income,2009,24.5,45.66526126709083,33.90528802460728,prueba,G3. Ingreso medio-bajo en expansión
+UGA,Uganda,Sub-Saharan Africa,Low income,2012,19.7,48.810239236312285,34.85415492894477,prueba,G3. Ingreso medio-bajo en expansión
+UGA,Uganda,Sub-Saharan Africa,Low income,2016,21.4,44.69537543852739,32.776165982542565,prueba,G3. Ingreso medio-bajo en expansión
+UGA,Uganda,Sub-Saharan Africa,Low income,2019,20.3,40.06037176643551,33.21074064815252,prueba,G3. Ingreso medio-bajo en expansión
+UKR,Ukraine,Europe & Central Asia,Upper middle income,2020,1.6,12.610403266940732,10.031803889865673,prueba,G1. Mayor ingreso y baja desigualdad
+URY,Uruguay,Latin America & Caribbean,High income,2022,9.9,18.123653639007454,18.847847142024143,entrenamiento,G1. Mayor ingreso y baja desigualdad
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,2021,17.0,22.598666348922507,22.640832890935577,entrenamiento,G3. Ingreso medio-bajo en expansión
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,2022,14.1,19.647599119893012,18.97976287600996,entrenamiento,G3. Ingreso medio-bajo en expansión
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,2023,11.0,20.83823923863378,18.645688661196644,entrenamiento,G3. Ingreso medio-bajo en expansión
+VEN,"Venezuela, RB",Latin America & Caribbean,,2000,41.6,28.62212554034881,27.982267623127743,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2001,31.1,36.11704431286391,33.31499432136777,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2002,41.1,41.193456020026275,40.442592651709504,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2003,54.0,48.00118173577795,44.93036585537925,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2004,53.1,41.107745665998365,39.92778494048796,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2005,42.4,40.31255647022598,37.93765859553215,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2006,33.1,33.652729469576784,29.831102024756042,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2007,27.5,28.451241653648353,28.426944304981735,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2008,27.7,26.834506817141097,26.9583390095549,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2009,26.4,26.65382385691279,26.699950372291095,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2010,26.8,26.64513999434524,26.81391853272286,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2011,27.4,27.658481473156595,27.26074714574978,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2012,27.2,27.989715105266733,27.77162979063153,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2013,29.4,27.77387867227615,27.174139066193163,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2014,29.5,26.770675498281076,26.42201207309374,entrenamiento,G2. Ingreso medio con alta desigualdad
+VEN,"Venezuela, RB",Latin America & Caribbean,,2015,33.1,27.966543440265397,26.84873543609239,entrenamiento,G2. Ingreso medio con alta desigualdad
+VNM,Viet Nam,East Asia & Pacific,Lower middle income,2016,9.2,21.207395568367204,15.421217283150435,prueba,G3. Ingreso medio-bajo en expansión
+VNM,Viet Nam,East Asia & Pacific,Lower middle income,2017,7.9,22.543689328328977,14.275067157535839,prueba,G3. Ingreso medio-bajo en expansión
+VNM,Viet Nam,East Asia & Pacific,Lower middle income,2018,6.8,23.177072078694085,14.19722218940484,prueba,G3. Ingreso medio-bajo en expansión
+VNM,Viet Nam,East Asia & Pacific,Lower middle income,2019,5.7,15.468943060335208,10.428871054796366,prueba,G3. Ingreso medio-bajo en expansión
+VNM,Viet Nam,East Asia & Pacific,Lower middle income,2020,4.8,16.585447175269326,10.798577068947951,prueba,G3. Ingreso medio-bajo en expansión
+VNM,Viet Nam,East Asia & Pacific,Lower middle income,2022,4.3,15.164752923731752,10.45046672056832,prueba,G3. Ingreso medio-bajo en expansión
+VUT,Vanuatu,East Asia & Pacific,Lower middle income,2019,15.9,25.153075096295307,22.54328922305951,entrenamiento,G3. Ingreso medio-bajo en expansión
+WSM,Samoa,East Asia & Pacific,Lower middle income,2008,26.9,27.896037176481762,29.101933302216505,entrenamiento,G2. Ingreso medio con alta desigualdad
+WSM,Samoa,East Asia & Pacific,Lower middle income,2013,18.8,22.983902074789274,21.795921870468344,entrenamiento,G2. Ingreso medio con alta desigualdad
+WSM,Samoa,East Asia & Pacific,Lower middle income,2018,21.9,20.851801170196918,20.390504230009288,entrenamiento,G2. Ingreso medio con alta desigualdad
+XKX,Kosovo,Europe & Central Asia,Upper middle income,2012,22.9,22.08953943721988,21.712951130254602,entrenamiento,G1. Mayor ingreso y baja desigualdad
+XKX,Kosovo,Europe & Central Asia,Upper middle income,2013,17.6,20.246514118702034,20.000840108288966,entrenamiento,G1. Mayor ingreso y baja desigualdad
+XKX,Kosovo,Europe & Central Asia,Upper middle income,2014,21.1,20.55776179705854,20.12814951977074,entrenamiento,G1. Mayor ingreso y baja desigualdad
+XKX,Kosovo,Europe & Central Asia,Upper middle income,2015,17.6,20.10942761223276,19.960238253292108,entrenamiento,G1. Mayor ingreso y baja desigualdad
+YEM,"Yemen, Rep.",Middle East & North Africa,Low income,2005,34.8,40.04998908639807,39.339036728465565,entrenamiento,G4. Ingreso bajo con brecha educativa
+YEM,"Yemen, Rep.",Middle East & North Africa,Low income,2014,48.6,41.48718306950724,38.31242021428622,entrenamiento,G4. Ingreso bajo con brecha educativa
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,2005,66.6,45.10473973570575,43.852987341353234,entrenamiento,G2. Ingreso medio con alta desigualdad
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,2008,62.1,44.71274991275635,43.20109794249672,entrenamiento,G2. Ingreso medio con alta desigualdad
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,2010,53.2,45.47530700204508,44.628236518329125,entrenamiento,G2. Ingreso medio con alta desigualdad
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,2014,55.5,45.56371427532736,44.530305838823445,entrenamiento,G2. Ingreso medio con alta desigualdad
+ZMB,Zambia,Sub-Saharan Africa,Lower middle income,2010,57.0,49.594057191746145,52.422176026051545,prueba,G2. Ingreso medio con alta desigualdad
+ZMB,Zambia,Sub-Saharan Africa,Lower middle income,2015,54.4,51.1040656541715,53.929285365268846,prueba,G2. Ingreso medio con alta desigualdad
+ZMB,Zambia,Sub-Saharan Africa,Lower middle income,2022,60.0,49.25790545924663,52.829009036656934,prueba,G2. Ingreso medio con alta desigualdad
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,2001,32.2,42.305480756253544,42.84752535830182,entrenamiento,G2. Ingreso medio con alta desigualdad
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,2011,22.5,37.434240113943765,35.47072571930187,entrenamiento,G2. Ingreso medio con alta desigualdad
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,2017,30.4,33.85499010378729,36.09795792649565,entrenamiento,G2. Ingreso medio con alta desigualdad
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,2019,38.3,48.72426564916562,49.938692499113095,entrenamiento,G2. Ingreso medio con alta desigualdad
